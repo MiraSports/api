@@ -5,13 +5,16 @@ import json
 import re
 import urllib.parse
 from typing import Any
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
-from .providers import ProviderError, USER_AGENT, _decode, _fetch
+from .providers import ProviderError, USER_AGENT, _decode, _fetch, _fetch_with_url
 
 
 class PlaybackError(RuntimeError):
     """Raised when an upstream media URL cannot be safely redirected."""
+
+
+DEFAULT_MEDIA_PLAYLIST_BANDWIDTH = 4_000_000
 
 
 def allowed_hosts_for_channel(channel: dict[str, Any]) -> set[str]:
@@ -86,6 +89,115 @@ def probe_hls_playlist(
         raise PlaybackError("Upstream HLS playlist is unavailable.") from error
     if not _decode(body).lstrip().startswith("#EXTM3U"):
         raise PlaybackError("Upstream did not return a valid HLS playlist.")
+
+
+def fetch_hls_manifest(
+    value: str,
+    allowed_hosts: set[str],
+    referer: str | None = None,
+) -> tuple[str, str]:
+    target = validate_upstream_url(value, allowed_hosts)
+    try:
+        body, _, final_url = _fetch_with_url(
+            target,
+            allowed_hosts=allowed_hosts,
+            referer=referer,
+            user_agent=USER_AGENT,
+            max_bytes=256 * 1024,
+            timeout=2.5,
+            allow_redirects=True,
+        )
+    except ProviderError as error:
+        raise PlaybackError("Upstream HLS playlist is unavailable.") from error
+    content = _decode(body)
+    if not content.lstrip().startswith("#EXTM3U"):
+        raise PlaybackError("Upstream did not return a valid HLS playlist.")
+    return content, final_url
+
+
+def _parse_hls_attributes(value: str) -> dict[str, str]:
+    parts: list[str] = []
+    start = 0
+    quoted = False
+    for index, character in enumerate(value):
+        if character == '"':
+            quoted = not quoted
+        elif character == "," and not quoted:
+            parts.append(value[start:index])
+            start = index + 1
+    parts.append(value[start:])
+
+    attributes: dict[str, str] = {}
+    for part in parts:
+        key, separator, raw_value = part.partition("=")
+        key = key.strip()
+        raw_value = raw_value.strip()
+        if not separator or not key or key in attributes:
+            raise PlaybackError("Upstream HLS variant attributes are invalid.")
+        if raw_value.startswith('"') and raw_value.endswith('"'):
+            raw_value = raw_value[1:-1]
+        attributes[key] = raw_value
+    return attributes
+
+
+def parse_hls_variants(
+    content: str,
+    base_url: str,
+    allowed_hosts: set[str],
+) -> tuple[int, bool, list[tuple[str, str]]]:
+    lines = [line.strip() for line in content.splitlines() if line.strip()]
+    version = 3
+    for line in lines:
+        if line.startswith("#EXT-X-VERSION:"):
+            try:
+                version = max(version, int(line.partition(":")[2]))
+            except ValueError as error:
+                raise PlaybackError("Upstream HLS version is invalid.") from error
+
+    variants: list[tuple[str, str]] = []
+    required_version = version
+    for index, line in enumerate(lines):
+        if not line.startswith("#EXT-X-STREAM-INF:"):
+            continue
+        attributes = _parse_hls_attributes(line.partition(":")[2])
+        bandwidth = attributes.get("BANDWIDTH", "")
+        if not bandwidth.isdecimal() or int(bandwidth) < 1:
+            raise PlaybackError("Upstream HLS variant bandwidth is invalid.")
+        if any(
+            attributes.get(group, "NONE") != "NONE"
+            for group in ("AUDIO", "VIDEO", "SUBTITLES", "CLOSED-CAPTIONS")
+        ):
+            raise PlaybackError("Upstream HLS variant uses media groups that cannot be combined.")
+
+        uri = None
+        for candidate in lines[index + 1:]:
+            if candidate.startswith("#EXT-X-STREAM-INF:"):
+                break
+            if not candidate.startswith("#"):
+                uri = candidate
+                break
+        if uri is None:
+            raise PlaybackError("Upstream HLS variant has no playlist URL.")
+        variant_url = validate_upstream_url(urljoin(base_url, uri), allowed_hosts)
+        variants.append((line, variant_url))
+        if any(
+            name in attributes
+            for name in ("AVERAGE-BANDWIDTH", "FRAME-RATE", "HDCP-LEVEL", "VIDEO-RANGE")
+        ):
+            required_version = max(required_version, 4)
+        if "VIDEO-RANGE" in attributes:
+            required_version = max(required_version, 7)
+
+    if not variants and any(line.startswith("#EXTINF:") for line in lines):
+        media_url = validate_upstream_url(base_url, allowed_hosts)
+        variants.append((
+            f"#EXT-X-STREAM-INF:BANDWIDTH={DEFAULT_MEDIA_PLAYLIST_BANDWIDTH}",
+            media_url,
+        ))
+
+    if not variants:
+        raise PlaybackError("Upstream HLS master contains no usable variants.")
+    return required_version, "#EXT-X-INDEPENDENT-SEGMENTS" in lines, variants
 
 
 def refresh_itcnbd_url(value: str, allowed_hosts: set[str]) -> str:

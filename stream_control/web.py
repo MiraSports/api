@@ -27,7 +27,8 @@ from .cli import PROVIDERS
 from .playback import (
     PlaybackError,
     allowed_hosts_for_channel,
-    probe_hls_playlist,
+    fetch_hls_manifest,
+    parse_hls_variants,
     refresh_itcnbd_url,
     validate_upstream_url,
 )
@@ -444,69 +445,87 @@ def create_app(
             },
         )
 
-    async def probe_merged_source(source: Any) -> str | None:
+    async def read_merged_source_variants(
+        source: Any,
+    ) -> tuple[int, bool, list[tuple[str, str]]] | None:
         source_provider = "unknown"
         try:
             source_slug, source_provider = merged_source_route(source)
             candidate = channel_for_slug(source_slug, source_provider)
             referer = candidate.get("page_url") if source_provider == "jagobd" else None
             referer = referer if isinstance(referer, str) else None
+            manifest_url: str | None = None
+            allowed_hosts: set[str]
             if source_provider == "jagobd":
                 allowed_hosts = allowed_hosts_for_channel(candidate)
                 saved_url = candidate.get("m3u8")
                 if isinstance(saved_url, str):
                     try:
-                        saved_url = validate_upstream_url(saved_url, allowed_hosts)
-                        await run_in_threadpool(
-                            probe_hls_playlist,
-                            saved_url,
+                        manifest_url = validate_upstream_url(saved_url, allowed_hosts)
+                        content, base_url = await run_in_threadpool(
+                            fetch_hls_manifest,
+                            manifest_url,
                             allowed_hosts,
                             referer,
                         )
-                        return saved_url
+                        return parse_hls_variants(content, base_url, allowed_hosts)
                     except (PlaybackError, ProviderError) as error:
                         LOGGER.debug(
                             "Saved Jagobd playlist for %s is unavailable; refreshing its page: %s",
                             source_slug,
                             error,
                         )
-                        pass
 
-            redirect_url, allowed_hosts = await resolve_upstream_playlist(candidate)
-            await run_in_threadpool(
-                probe_hls_playlist,
-                redirect_url,
+            manifest_url, allowed_hosts = await resolve_upstream_playlist(candidate)
+            content, base_url = await run_in_threadpool(
+                fetch_hls_manifest,
+                manifest_url,
                 allowed_hosts,
                 referer,
             )
-            return redirect_url
+            return parse_hls_variants(content, base_url, allowed_hosts)
         except HTTPException as error:
             LOGGER.warning(
-                "Merged source %s could not be checked: %s",
+                "Merged source %s could not be added to its HLS master playlist: %s",
                 source_provider,
                 error.detail,
             )
         except (PlaybackError, ProviderError) as error:
             LOGGER.warning(
-                "Merged source %s failed its HLS playlist check: %s",
+                "Merged source %s could not be added to its HLS master playlist: %s",
                 source_provider,
                 error,
             )
         return None
 
-    async def first_available_merged_source(sources: list[Any]) -> str | None:
-        tasks = [asyncio.create_task(probe_merged_source(source)) for source in sources]
-        try:
-            for completed in asyncio.as_completed(tasks):
-                redirect_url = await completed
-                if redirect_url is not None:
-                    return redirect_url
-        finally:
-            for task in tasks:
-                if not task.done():
-                    task.cancel()
-            await asyncio.gather(*tasks, return_exceptions=True)
-        return None
+    async def build_merged_master_playlist(sources: list[Any]) -> str:
+        source_variants = await asyncio.gather(
+            *(read_merged_source_variants(source) for source in sources)
+        )
+        variants = [
+            variant
+            for result in source_variants
+            if result is not None
+            for variant in result[2]
+        ]
+        if not variants:
+            raise HTTPException(
+                status_code=502,
+                detail="No merged channel source returned a valid HLS variant playlist.",
+            )
+
+        version = max((result[0] for result in source_variants if result is not None), default=3)
+        independent = all(
+            result[1]
+            for result in source_variants
+            if result is not None
+        )
+        lines = ["#EXTM3U", f"#EXT-X-VERSION:{version}"]
+        if independent:
+            lines.append("#EXT-X-INDEPENDENT-SEGMENTS")
+        for stream_info, variant_url in variants:
+            lines.extend((stream_info, variant_url))
+        return "\n".join(lines) + "\n"
 
     def catalogue_summary(provider: str) -> dict[str, Any]:
         path = saved_catalogue_file(provider)
@@ -894,12 +913,14 @@ def create_app(
                 if not isinstance(sources, list) or not sources:
                     raise HTTPException(status_code=500, detail="Combined channel sources are invalid.")
                 if len(sources) > 1:
-                    redirect_url = await first_available_merged_source(sources)
-                    if redirect_url is not None:
-                        return upstream_redirect(redirect_url)
-                    raise HTTPException(
-                        status_code=502,
-                        detail="No merged channel source returned a valid HLS playlist.",
+                    playlist = await build_merged_master_playlist(sources)
+                    return PlainTextResponse(
+                        playlist,
+                        media_type="application/vnd.apple.mpegurl",
+                        headers={
+                            "Access-Control-Allow-Origin": "*",
+                            "Cache-Control": "no-store",
+                        },
                     )
                 source_slug, provider_hint = merged_source_route(sources[0])
                 channel = channel_for_slug(source_slug, provider_hint)
