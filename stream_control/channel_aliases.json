@@ -1,0 +1,194 @@
+[
+  {
+    "canonical": "GTV",
+    "aliases": [
+      "Gazi TV",
+      "Gazi Television",
+      "Gazi Television GTV"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/GTV_(Bangladeshi_TV_channel)",
+      "https://gazitv.com/"
+    ],
+    "note": "The channel reference identifies GTV as also known as Gazi Television."
+  },
+  {
+    "canonical": "Global Television",
+    "aliases": [
+      "Global TV",
+      "Global TV HD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Global_Television_(Bangladeshi_TV_channel)",
+      "https://globaltvbd.com/"
+    ],
+    "quality_variants": true,
+    "note": "The Bangladesh channel reference and official site identify the Global TV brand; HD is kept as a stream variant."
+  },
+  {
+    "canonical": "Star News",
+    "aliases": [
+      "Star News HD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Star_News_(Bangladesh)"
+    ],
+    "quality_variants": true,
+    "note": "The reference identifies the Bangladeshi Star News channel; the HD suffix denotes the stream quality variant."
+  },
+  {
+    "canonical": "And TV",
+    "aliases": [
+      "&TV"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/%26TV",
+      "https://andtv.zee5.com/"
+    ],
+    "note": "The reference explicitly says &TV is also known as And TV."
+  },
+  {
+    "canonical": "And Pictures",
+    "aliases": [
+      "&Pictures",
+      "And Picture",
+      "And Pictures HD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/%26TV"
+    ],
+    "quality_variants": true,
+    "note": "The reference describes &Pictures as a separate Zee movie channel; HD is retained as a source variant."
+  },
+  {
+    "canonical": "Channel 1",
+    "aliases": [
+      "Channel 1 HD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Channel_1_(Bangladesh)"
+    ],
+    "quality_variants": true,
+    "note": "The reference identifies Channel 1 as the Bangladeshi channel; the HD suffix denotes the stream quality variant."
+  },
+  {
+    "canonical": "Discover Pakistan",
+    "aliases": [
+      "Discover Pikstan"
+    ],
+    "evidence": [
+      "https://discoverpakistan.tv/"
+    ],
+    "note": "The official channel site uses Discover Pakistan; Pikstan is the source catalogue misspelling."
+  },
+  {
+    "canonical": "News24 BD",
+    "aliases": [
+      "News 24 BD",
+      "NEWS24 TV",
+      "News24 TV"
+    ],
+    "evidence": [
+      "https://news24bd.tv/live-tv"
+    ],
+    "note": "The official live page brands the Bangladeshi service News24 BD."
+  },
+  {
+    "canonical": "Peace TV Bangla",
+    "aliases": [
+      "Peace TV Bangla HD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Peace_TV",
+      "https://www.peacetv.tv/"
+    ],
+    "quality_variants": true,
+    "note": "Peace TV lists Peace TV Bangla as a sister service and publishes an HD picture format."
+  },
+  {
+    "canonical": "Bangla TV",
+    "aliases": [
+      "Bangla TV HD"
+    ],
+    "evidence": [
+      "https://banglatv.tv/"
+    ],
+    "quality_variants": true,
+    "note": "The user confirms the SM IPTV Bangla TV HD entry is the same Bangla TV service; keep HD as a source quality variant."
+  },
+  {
+    "canonical": "Ekushey TV",
+    "aliases": [
+      "ETV"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Ekushey_Television"
+    ],
+    "note": "Ekushey Television's reference identifies ETV as its acronym."
+  },
+  {
+    "canonical": "Sony Entertainment Television",
+    "aliases": [
+      "Sony Entertainmaint",
+      "Sony Entertainmaint HD",
+      "Sony Entertainmaint SD",
+      "Sony Entertainment TV",
+      "Sony Entertainment Television HD",
+      "Sony Entertainment Television SD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Sony_Entertainment_Television"
+    ],
+    "quality_variants": true,
+    "note": "The source playlist's misspelling is normalized to the documented Sony Entertainment Television brand; HD and SD labels remain per-source variants."
+  },
+  {
+    "canonical": "TLC",
+    "aliases": [
+      "TLC HD",
+      "TLC SD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/TLC_(TV_network)"
+    ],
+    "quality_variants": true,
+    "note": "The reference identifies one TLC channel with an HDTV picture downscaled for its SD feed."
+  },
+  {
+    "canonical": "Animal Planet",
+    "aliases": [
+      "Animal Planet HD",
+      "Animal Planet SD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Animal_Planet_(India)"
+    ],
+    "quality_variants": true,
+    "note": "The India-subcontinent channel reference describes the HD version of the same Animal Planet service."
+  },
+  {
+    "canonical": "Discovery Channel",
+    "aliases": [
+      "Discovery",
+      "Discovery HD",
+      "Discovery SD"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Discovery_Channel"
+    ],
+    "quality_variants": true,
+    "note": "The Discovery Channel identity is canonicalized; HD and SD labels identify source quality variants."
+  },
+  {
+    "canonical": "Time TV USA",
+    "aliases": [
+      "TIME TV USA",
+      "Time Televison | USA",
+      "Time Television USA"
+    ],
+    "evidence": [
+      "https://timetvusa.com/"
+    ],
+    "note": "The official USA site brands its live broadcast as Time TV."
+  }
+]

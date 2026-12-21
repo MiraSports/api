@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Stream Control</title>
+    <link rel="stylesheet" href="/static/app.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Stream Control home">
+          <span class="brand-mark">SC</span>
+          <span><strong>Stream Control</strong><small>Private catalogue console</small></span>
+        </a>
+        <div class="topbar-meta"><span class="live-dot"></span> Local instance</div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">YOUR PROVIDER WORKSPACE</p>
+            <h1>Channel catalogues,<br><span>under your control.</span></h1>
+            <p class="hero-text">Collect, review and export provider catalogues from one private dashboard.</p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="screen-icon"><span></span><i></i><i></i><i></i></div>
+          </div>
+        </section>
+
+        <section class="section-heading">
+          <div><p class="eyebrow">CONTROL ROOM</p><h2>Providers</h2></div>
+          <div class="collection-controls">
+            <label for="max-pages">Page limit</label>
+            <input id="max-pages" type="number" min="1" max="1000" value="100" inputmode="numeric">
+            <button id="scrape-all" class="button button-primary"><span aria-hidden="true">↻</span> Collect all</button>
+          </div>
+        </section>
+
+        <section id="provider-grid" class="provider-grid" aria-live="polite">
+          <article class="provider-card skeleton"></article>
+          <article class="provider-card skeleton"></article>
+          <article class="provider-card skeleton"></article>
+        </section>
+
+        <section class="channel-panel">
+          <div class="section-heading channel-heading">
+            <div>
+              <p class="eyebrow">PLAYBACK LINKS</p>
+              <h2>Combined channels</h2>
+            </div>
+            <div class="channel-controls">
+              <label class="visually-hidden" for="channel-search">Search channels</label>
+              <input id="channel-search" type="search" placeholder="Search channels">
+              <button id="copy-all-channels" class="button button-primary button-small" disabled>
+                Copy all URLs
+              </button>
+            </div>
+          </div>
+          <p class="channel-hint">Copy a channel URL for your HLS player, or copy the complete list.</p>
+          <div id="channel-list" class="channel-list" aria-live="polite">
+            <div class="activity-empty"><span class="empty-mark">…</span><div><strong>Loading channels</strong></div></div>
+          </div>
+          <div id="channel-count" class="channel-count"></div>
+        </section>
+
+        <section class="activity-panel">
+          <div class="section-heading activity-heading">
+            <div><p class="eyebrow">LIVE ACTIVITY</p><h2>Collection status</h2></div>
+            <span id="refresh-label" class="muted">Checking status…</span>
+          </div>
+          <div id="activity" class="activity-empty">
+            <span class="empty-mark">✓</span>
+            <div><strong>Ready when you are</strong><p>Choose a provider to start a collection.</p></div>
+          </div>
+        </section>
+
+        <aside class="notice">
+          <span class="notice-icon">i</span>
+          <p><strong>Keep catalogues private.</strong> Export files may contain signed stream links. This console is bound to this computer only.</p>
+        </aside>
+      </main>
+      <footer><span>STREAM CONTROL <span class="footer-separator">/</span> LOCAL ADMIN</span><span id="clock"></span></footer>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

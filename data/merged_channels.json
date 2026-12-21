@@ -1,0 +1,5728 @@
+{
+  "provider": "merged",
+  "schema_version": 1,
+  "scraped_at": "2026-12-21T10:32:05.950129+00:00",
+  "complete": false,
+  "channel_count": 315,
+  "source_count": 369,
+  "failure_count": 44,
+  "source_catalogues": [
+    {
+      "provider": "aynaott",
+      "exists": true,
+      "complete": true,
+      "channel_count": 229,
+      "failure_count": 0,
+      "scraped_at": "2026-12-21T10:28:09.016239+00:00"
+    },
+    {
+      "provider": "jagobd",
+      "exists": true,
+      "complete": false,
+      "channel_count": 68,
+      "failure_count": 44,
+      "scraped_at": "2026-12-21T10:32:05.400245+00:00"
+    },
+    {
+      "provider": "sm_iptv",
+      "exists": true,
+      "complete": true,
+      "channel_count": 72,
+      "failure_count": 0,
+      "scraped_at": "2026-12-21T10:32:05.945518+00:00"
+    }
+  ],
+  "channels": [
+    {
+      "key": "3abnkids",
+      "name": "3ABN Kids",
+      "path": "/3abnkids/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "3ABN Kids",
+          "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+          "channel_path": "/3abn-kids/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "9xjalwa",
+      "name": "9x Jalwa",
+      "path": "/9xjalwa/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "9x Jalwa",
+          "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8",
+          "channel_path": "/9x-jalwa/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "9xjhakaas",
+      "name": "9x Jhakaas",
+      "path": "/9xjhakaas/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "9x Jhakaas",
+          "url": "https://tvsen3.aynaott.com/zmcc2Yy4/index.m3u8",
+          "channel_path": "/9x-jhakaas/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "9xtashan",
+      "name": "9X Tashan",
+      "path": "/9xtashan/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "9X Tashan",
+          "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+          "channel_path": "/9x-tashan/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "9xm",
+      "name": "9XM",
+      "path": "/9xm/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "9XM",
+          "url": "https://tvsen3.aynaott.com/qCrLpS9v/index.m3u8",
+          "channel_path": "/9xm/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "abc7bay",
+      "name": "ABC 7 Bay",
+      "path": "/abc7bay/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ABC 7 Bay",
+          "url": "https://content.uplynk.com/channel/ext/4413701bf5a1488db55b767f8ae9d4fa/kgo_24x7_news.m3u8",
+          "channel_path": "/abc-7-bay/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "abcnews",
+      "name": "ABC News",
+      "path": "/abcnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ABC News",
+          "url": "https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8",
+          "channel_path": "/abc-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "abn",
+      "name": "ABN",
+      "path": "/abn/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ABN",
+          "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8",
+          "channel_path": "/abn/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "accuweather",
+      "name": "Accu Weather",
+      "path": "/accuweather/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Accu Weather",
+          "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8",
+          "channel_path": "/accu-weather/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "adventureearth",
+      "name": "Adventure Earth",
+      "path": "/adventureearth/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Adventure Earth",
+          "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8",
+          "channel_path": "/adventure-earth/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "afroturktv",
+      "name": "Afroturk TV",
+      "path": "/afroturktv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Afroturk TV",
+          "url": "https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8",
+          "channel_path": "/afroturk-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "aljazeera",
+      "name": "Al Jazeera",
+      "path": "/aljazeera/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Al Jazeera",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/al-jazeera/index.m3u8",
+          "page_url": "https://www.jagobd.com/aljazeera"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Al Jazeera",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8",
+          "channel_path": "/al-jazeera/index.m3u8",
+          "tvg_id": "al_jazeera"
+        }
+      ]
+    },
+    {
+      "key": "aljazeeranews",
+      "name": "Aljazeera News",
+      "path": "/aljazeeranews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Aljazeera News",
+          "url": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8",
+          "channel_path": "/aljazeera-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "amc",
+      "name": "Amc",
+      "path": "/amc/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Amc",
+          "url": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8",
+          "channel_path": "/amc/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "amctv",
+      "name": "AMC TV",
+      "path": "/amctv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "AMC TV",
+          "url": "https://tvsen6.aynaott.com/amc/index.m3u8",
+          "channel_path": "/amc-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "anandatv",
+      "name": "Ananda TV",
+      "path": "/anandatv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Ananda TV",
+          "url": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8",
+          "channel_path": "/ananda-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Ananda TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ananda-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/anandatv"
+        }
+      ]
+    },
+    {
+      "key": "anbnews",
+      "name": "ANB News",
+      "path": "/anbnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ANB News",
+          "url": "https://tvsen6.aynaott.com/H5aeGVSjindex.m3u8",
+          "channel_path": "/anb-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "andpictures",
+      "name": "And Pictures",
+      "path": "/andpictures/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "And Pictures HD",
+          "url": "https://tvsen6.aynaott.com/andpictureshd/index.m3u8",
+          "variant": "HD",
+          "channel_path": "/and-pictures-hd/index.m3u8"
+        },
+        {
+          "provider": "aynaott",
+          "channel_name": "&Pictures",
+          "url": "https://tvsen3.aynaott.com/jzT482XQ/index.m3u8",
+          "channel_path": "/pictures/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "And Picture",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8",
+          "channel_path": "/and-picture/index.m3u8",
+          "tvg_id": "and_picture"
+        }
+      ],
+      "aliases": [
+        "&Pictures",
+        "And Picture",
+        "And Pictures HD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/%26TV"
+      ]
+    },
+    {
+      "key": "andtv",
+      "name": "And TV",
+      "path": "/andtv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "And TV",
+          "url": "https://tvsen6.aynaott.com/AndTV/index.m3u8",
+          "channel_path": "/and-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "And TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8",
+          "channel_path": "/and-tv/index.m3u8",
+          "tvg_id": "and_tv"
+        }
+      ],
+      "identity_evidence": [
+        "https://andtv.zee5.com/",
+        "https://en.wikipedia.org/wiki/%26TV"
+      ]
+    },
+    {
+      "key": "animalplanet",
+      "name": "Animal Planet",
+      "path": "/animalplanet/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Animal Planet HD",
+          "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8",
+          "variant": "HD",
+          "channel_path": "/animal-planet-hd/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Animal Planet HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8",
+          "variant": "HD",
+          "channel_path": "/animal-planet-hd/index.m3u8",
+          "tvg_id": "animal_planet_hd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Animal Planet SD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8",
+          "variant": "SD",
+          "channel_path": "/animal-planet-sd/index.m3u8",
+          "tvg_id": "animal_planet_sd"
+        }
+      ],
+      "aliases": [
+        "Animal Planet HD",
+        "Animal Planet SD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Animal_Planet_(India)"
+      ]
+    },
+    {
+      "key": "arirangworld",
+      "name": "Arirang World",
+      "path": "/arirangworld/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Arirang World",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8",
+          "channel_path": "/arirang-world/index.m3u8",
+          "tvg_id": "arirang_world"
+        }
+      ]
+    },
+    {
+      "key": "asiantv",
+      "name": "Asian TV",
+      "path": "/asiantv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Asian TV",
+          "url": "https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8",
+          "channel_path": "/asian-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Asian TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8",
+          "channel_path": "/asian-tv/index.m3u8",
+          "tvg_id": "asian_tv"
+        }
+      ]
+    },
+    {
+      "key": "asparktv",
+      "name": "ASPARK TV",
+      "path": "/asparktv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ASPARK TV",
+          "url": "https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8",
+          "channel_path": "/aspark-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "assamtalks",
+      "name": "Assam Talks",
+      "path": "/assamtalks/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Assam Talks",
+          "url": "https://tvsen7.aynaott.com/AssamTalks/index.m3u8",
+          "channel_path": "/assam-talks/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "atnbangla",
+      "name": "ATN Bangla",
+      "path": "/atnbangla/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ATN Bangla",
+          "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8",
+          "channel_path": "/atn-bangla/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "ATN Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/atn-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/atn-bangla"
+        }
+      ]
+    },
+    {
+      "key": "atnbanglauk",
+      "name": "ATN Bangla UK",
+      "path": "/atnbanglauk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "ATN Bangla UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/atn-bangla-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/atnbanglauk"
+        }
+      ]
+    },
+    {
+      "key": "atnnews",
+      "name": "ATN News",
+      "path": "/atnnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ATN News",
+          "url": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8",
+          "channel_path": "/atn-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "axs",
+      "name": "AXS",
+      "path": "/axs/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "AXS",
+          "url": "https://tvsen6.aynaott.com/axs/index.m3u8",
+          "channel_path": "/axs/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "aynatv",
+      "name": "Ayna TV",
+      "path": "/aynatv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Ayna TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ayna-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/aynatv"
+        }
+      ]
+    },
+    {
+      "key": "azantvcanada",
+      "name": "Azan TV Canada",
+      "path": "/azantvcanada/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Azan TV Canada",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/azan-tv-canada/index.m3u8",
+          "page_url": "https://www.jagobd.com/azan-tv"
+        }
+      ]
+    },
+    {
+      "key": "b4uhitz",
+      "name": "B4U Hitz",
+      "path": "/b4uhitz/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "B4U Hitz",
+          "url": "https://tvsen6.aynaott.com/B4UHitz/index.m3u8",
+          "channel_path": "/b4u-hitz/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "b4ukadak",
+      "name": "B4U Kadak",
+      "path": "/b4ukadak/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "B4U Kadak",
+          "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+          "channel_path": "/b4u-kadak/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "b4umovies",
+      "name": "B4u Movies",
+      "path": "/b4umovies/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "B4u Movies",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8",
+          "channel_path": "/b4u-movies/index.m3u8",
+          "tvg_id": "b4u_movies"
+        }
+      ]
+    },
+    {
+      "key": "b4umusic",
+      "name": "B4u Music",
+      "path": "/b4umusic/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "B4u Music",
+          "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
+          "channel_path": "/b4u-music/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "B4u Music",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8",
+          "channel_path": "/b4u-music/index.m3u8",
+          "tvg_id": "b4u_music"
+        }
+      ]
+    },
+    {
+      "key": "bahrainsports1",
+      "name": "Bahrain Sports 1",
+      "path": "/bahrainsports1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bahrain Sports 1",
+          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
+          "channel_path": "/bahrain-sports-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "bahrainsports2",
+      "name": "Bahrain Sports 2",
+      "path": "/bahrainsports2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bahrain Sports 2",
+          "url": "https://tvsen6.aynaott.com/BahrainSports2/index.m3u8",
+          "channel_path": "/bahrain-sports-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "banglatv",
+      "name": "Bangla TV",
+      "path": "/banglatv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bangla TV",
+          "url": "https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8",
+          "channel_path": "/bangla-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Bangla TV HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8",
+          "variant": "HD",
+          "channel_path": "/bangla-tv-hd/index.m3u8",
+          "tvg_id": "bangla_tv_hd"
+        }
+      ],
+      "aliases": [
+        "Bangla TV HD"
+      ],
+      "identity_evidence": [
+        "https://banglatv.tv/"
+      ]
+    },
+    {
+      "key": "banglavision",
+      "name": "Bangla Vision",
+      "path": "/banglavision/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bangla Vision",
+          "url": "https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8",
+          "channel_path": "/bangla-vision/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "banglarkontho24",
+      "name": "Banglar kontho 24",
+      "path": "/banglarkontho24/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Banglar kontho 24",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/banglar-kontho-24/index.m3u8",
+          "page_url": "https://www.jagobd.com/banglarkontho24"
+        }
+      ]
+    },
+    {
+      "key": "bbcnews",
+      "name": "BBC News",
+      "path": "/bbcnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BBC News",
+          "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8",
+          "channel_path": "/bbc-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "beinsports",
+      "name": "beIN SPORTS",
+      "path": "/beinsports/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "beIN SPORTS",
+          "url": "https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8",
+          "channel_path": "/bein-sports/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "beinsports1",
+      "name": "Bein Sports 1",
+      "path": "/beinsports1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bein Sports 1",
+          "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8",
+          "channel_path": "/bein-sports-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "bharatsamachar",
+      "name": "Bharat Samachar",
+      "path": "/bharatsamachar/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bharat Samachar",
+          "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+          "channel_path": "/bharat-samachar/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "bijoytv",
+      "name": "Bijoy TV",
+      "path": "/bijoytv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bijoy TV",
+          "url": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8",
+          "channel_path": "/bijoy-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Bijoy TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8",
+          "channel_path": "/bijoy-tv/index.m3u8",
+          "tvg_id": "bijoy_tv"
+        }
+      ]
+    },
+    {
+      "key": "bleavfootball",
+      "name": "Bleav Football",
+      "path": "/bleavfootball/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bleav Football",
+          "url": "https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8",
+          "channel_path": "/bleav-football/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "bloombergtv",
+      "name": "Bloomberg TV",
+      "path": "/bloombergtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Bloomberg TV",
+          "url": "https://tvsen6.aynaott.com/bloombergtv/index.m3u8",
+          "channel_path": "/bloomberg-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "boishakhitv",
+      "name": "Boishakhi TV",
+      "path": "/boishakhitv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Boishakhi TV",
+          "url": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8",
+          "channel_path": "/boishakhi-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Boishakhi TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/boishakhitv-org.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/boishakhi-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/boishakhitv"
+        }
+      ]
+    },
+    {
+      "key": "bravo",
+      "name": "BRAVO",
+      "path": "/bravo/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BRAVO",
+          "url": "https://tvsen3.aynaott.com/AXsdcQ8A/index.m3u8",
+          "channel_path": "/bravo/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "btvctg",
+      "name": "BTV CTG",
+      "path": "/btvctg/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BTV CTG",
+          "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
+          "channel_path": "/btv-ctg/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "btvnationalhd",
+      "name": "BTV NATIONAL HD",
+      "path": "/btvnationalhd/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BTV NATIONAL HD",
+          "url": "https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8",
+          "channel_path": "/btv-national-hd/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "btvnews",
+      "name": "BTV News",
+      "path": "/btvnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BTV News",
+          "url": "https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8",
+          "channel_path": "/btv-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "btvworld",
+      "name": "BTV World",
+      "path": "/btvworld/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "BTV World",
+          "url": "https://tvsen6.aynaott.com/AQLYTPfXtjm5x7zj7AsM/index.m3u8",
+          "channel_path": "/btv-world/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cartoonnetworkhd",
+      "name": "Cartoon Network HD",
+      "path": "/cartoonnetworkhd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Cartoon Network HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8",
+          "channel_path": "/cartoon-network-hd/index.m3u8",
+          "tvg_id": "cartoon_network_hd"
+        }
+      ]
+    },
+    {
+      "key": "cb24tv",
+      "name": "CB24 TV",
+      "path": "/cb24tv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "CB24 TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cb24.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/cb24-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/cb24tv"
+        }
+      ]
+    },
+    {
+      "key": "cbstv",
+      "name": "CBS TV",
+      "path": "/cbstv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CBS TV",
+          "url": "https://tvsen7.aynaott.com/cbs/index.m3u8",
+          "channel_path": "/cbs-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cgtn",
+      "name": "CGTN",
+      "path": "/cgtn/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "CGTN",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtn.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/cgtn/index.m3u8",
+          "page_url": "https://www.jagobd.com/cgtn"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "CGTN",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/cgtn.m3u8",
+          "channel_path": "/cgtn/index.m3u8",
+          "tvg_id": "cgtn"
+        }
+      ]
+    },
+    {
+      "key": "cgtndocumentary",
+      "name": "CGTN Documentary",
+      "path": "/cgtndocumentary/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CGTN Documentary",
+          "url": "https://tvsen6.aynaott.com/cgtnDocumentary/index.m3u8",
+          "channel_path": "/cgtn-documentary/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "CGTN Documentary",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/cgtndoc.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/cgtn-documentary/index.m3u8",
+          "page_url": "https://www.jagobd.com/cgtndocumentary"
+        }
+      ]
+    },
+    {
+      "key": "channel1",
+      "name": "Channel 1",
+      "path": "/channel1/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel 1",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-1/index.m3u8",
+          "page_url": "https://www.jagobd.com/channel1"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Channel 1 HD",
+          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8",
+          "variant": "HD",
+          "channel_path": "/channel-1-hd/index.m3u8",
+          "tvg_id": "channel_1_hd"
+        }
+      ],
+      "aliases": [
+        "Channel 1 HD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Channel_1_(Bangladesh)"
+      ]
+    },
+    {
+      "key": "channel24",
+      "name": "Channel 24",
+      "path": "/channel24/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Channel 24",
+          "url": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
+          "channel_path": "/channel-24/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel 24",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-24/index.m3u8",
+          "page_url": "https://www.jagobd.com/channel24"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Channel 24",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8",
+          "channel_path": "/channel-24/index.m3u8",
+          "tvg_id": "channel_24"
+        }
+      ]
+    },
+    {
+      "key": "channel52",
+      "name": "Channel 52",
+      "path": "/channel52/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Channel 52",
+          "url": "https://tvsen6.aynaott.com/channel52/index.m3u8",
+          "channel_path": "/channel-52/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "channel52usa",
+      "name": "Channel 52 USA",
+      "path": "/channel52usa/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel 52 USA",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-52-usa/index.m3u8",
+          "page_url": "https://www.jagobd.com/channel52usa"
+        }
+      ]
+    },
+    {
+      "key": "channel9",
+      "name": "Channel 9",
+      "path": "/channel9/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Channel 9",
+          "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8",
+          "channel_path": "/channel-9/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel 9",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-9/index.m3u8",
+          "page_url": "https://www.jagobd.com/channel9hd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Channel 9",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8",
+          "channel_path": "/channel-9/index.m3u8",
+          "tvg_id": "channel_9"
+        }
+      ]
+    },
+    {
+      "key": "channeli",
+      "name": "Channel I",
+      "path": "/channeli/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Channel I",
+          "url": "https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8",
+          "channel_path": "/channel-i/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Channeli",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channeli-8-org.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channeli/index.m3u8",
+          "page_url": "https://www.jagobd.com/channeli"
+        }
+      ],
+      "aliases": [
+        "Channeli"
+      ]
+    },
+    {
+      "key": "channelsbd",
+      "name": "Channel S BD",
+      "path": "/channelsbd/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel S BD",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-s-bd/index.m3u8",
+          "page_url": "https://www.jagobd.com/channelsbd"
+        }
+      ]
+    },
+    {
+      "key": "channelshd",
+      "name": "Channel S HD",
+      "path": "/channelshd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Channel S HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8",
+          "channel_path": "/channel-s-hd/index.m3u8",
+          "tvg_id": "channel_s_hd"
+        }
+      ]
+    },
+    {
+      "key": "channelsuk",
+      "name": "Channel S UK",
+      "path": "/channelsuk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Channel S UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/channel-s-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/channelsuk"
+        }
+      ]
+    },
+    {
+      "key": "channelwin",
+      "name": "Channel Win",
+      "path": "/channelwin/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Channel Win",
+          "url": "https://cdn-4.pishow.tv/live/229/master.m3u8",
+          "channel_path": "/channel-win/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cmactv",
+      "name": "CMAC TV",
+      "path": "/cmactv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CMAC TV",
+          "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+          "channel_path": "/cmac-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cna",
+      "name": "CNA",
+      "path": "/cna/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "CNA",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8",
+          "channel_path": "/cna/index.m3u8",
+          "tvg_id": "cna"
+        }
+      ]
+    },
+    {
+      "key": "cnbctv",
+      "name": "CNBC TV",
+      "path": "/cnbctv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CNBC TV",
+          "url": "https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8",
+          "channel_path": "/cnbc-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cnn",
+      "name": "CNN",
+      "path": "/cnn/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CNN",
+          "url": "https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8",
+          "channel_path": "/cnn/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "CNN",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8",
+          "channel_path": "/cnn/index.m3u8",
+          "tvg_id": "cnn"
+        }
+      ]
+    },
+    {
+      "key": "colorsbangla",
+      "name": "Colors Bangla",
+      "path": "/colorsbangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Colors Bangla",
+          "url": "https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8",
+          "channel_path": "/colors-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "comedycentral",
+      "name": "COMEDY CENTRAL",
+      "path": "/comedycentral/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "COMEDY CENTRAL",
+          "url": "https://tvsen7.aynaott.com/strusmtyumuru/index.m3u8",
+          "channel_path": "/comedy-central/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cookingtv",
+      "name": "COOKING TV",
+      "path": "/cookingtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "COOKING TV",
+          "url": "https://tvsen3.aynaott.com/s2FwmdbM/index.m3u8",
+          "channel_path": "/cooking-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cp24",
+      "name": "CP 24",
+      "path": "/cp24/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "CP 24",
+          "url": "https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8",
+          "channel_path": "/cp-24/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "cricketgold",
+      "name": "Cricket Gold",
+      "path": "/cricketgold/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Cricket Gold",
+          "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+          "channel_path": "/cricket-gold/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dabangg",
+      "name": "Dabangg",
+      "path": "/dabangg/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dabangg",
+          "url": "https://tvsen3.aynaott.com/cXpKEQ8U/index.m3u8",
+          "channel_path": "/dabangg/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dangal",
+      "name": "Dangal",
+      "path": "/dangal/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dangal",
+          "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+          "channel_path": "/dangal/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dangal2",
+      "name": "Dangal 2",
+      "path": "/dangal2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dangal 2",
+          "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+          "channel_path": "/dangal-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dbcnews",
+      "name": "DBC News",
+      "path": "/dbcnews/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "DBC News",
+          "url": "https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8",
+          "channel_path": "/dbc-news/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "DBC News",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/dbc-news/index.m3u8",
+          "page_url": "https://www.jagobd.com/dbcnews"
+        }
+      ]
+    },
+    {
+      "key": "ddbangla",
+      "name": "DD Bangla",
+      "path": "/ddbangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "DD Bangla",
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8",
+          "channel_path": "/dd-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "ddsports",
+      "name": "DD Sports",
+      "path": "/ddsports/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "DD Sports",
+          "url": "https://cdn-6.pishow.tv/live/13/master.m3u8",
+          "channel_path": "/dd-sports/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "deentv",
+      "name": "Deen TV",
+      "path": "/deentv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Deen TV",
+          "url": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8",
+          "channel_path": "/deen-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "deentvuk",
+      "name": "Deen TV UK",
+      "path": "/deentvuk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Deen TV UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deentv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/deen-tv-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/deentvuk"
+        }
+      ]
+    },
+    {
+      "key": "deeptotv",
+      "name": "Deepto TV",
+      "path": "/deeptotv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Deepto TV",
+          "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8",
+          "channel_path": "/deepto-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "deshbanglatv",
+      "name": "Desh Bangla TV",
+      "path": "/deshbanglatv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Desh Bangla TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/desh-bangla-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/deshbanglatv"
+        }
+      ]
+    },
+    {
+      "key": "deshtv",
+      "name": "Desh TV",
+      "path": "/deshtv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Desh TV",
+          "url": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8",
+          "channel_path": "/desh-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Desh TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/desh-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/deshtv"
+        }
+      ]
+    },
+    {
+      "key": "deshebideshetvcanada",
+      "name": "DesheBideshe TV | Canada",
+      "path": "/deshebideshetvcanada/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "DesheBideshe TV | Canada",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshebideshe.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/deshebideshe-tv-canada/index.m3u8",
+          "page_url": "https://www.jagobd.com/deshebideshe-tv"
+        }
+      ]
+    },
+    {
+      "key": "dhamaal",
+      "name": "Dhamaal",
+      "path": "/dhamaal/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dhamaal",
+          "url": "https://tvsen6.aynascope.com/F4Z6es8E/index.m3u8",
+          "channel_path": "/dhamaal/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dhinchaak",
+      "name": "Dhinchaak",
+      "path": "/dhinchaak/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dhinchaak",
+          "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+          "channel_path": "/dhinchaak/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dhoommusicbangla",
+      "name": "Dhoom Music Bangla",
+      "path": "/dhoommusicbangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dhoom Music Bangla",
+          "url": "https://tvsen6.aynaott.com/dhoom/index.m3u8",
+          "channel_path": "/dhoom-music-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dim",
+      "name": "DIM",
+      "path": "/dim/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "DIM",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dimtv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/dim/index.m3u8",
+          "page_url": "https://www.jagobd.com/dim"
+        }
+      ]
+    },
+    {
+      "key": "discoverpakistan",
+      "name": "Discover Pakistan",
+      "path": "/discoverpakistan/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Discover Pikstan",
+          "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+          "channel_path": "/discover-pikstan/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Discover Pakistan",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/discover-pakistan/index.m3u8",
+          "page_url": "https://www.jagobd.com/discoverpakistan"
+        }
+      ],
+      "aliases": [
+        "Discover Pikstan"
+      ],
+      "identity_evidence": [
+        "https://discoverpakistan.tv/"
+      ]
+    },
+    {
+      "key": "discoverychannel",
+      "name": "Discovery Channel",
+      "path": "/discoverychannel/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Discovery HD",
+          "url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8",
+          "variant": "HD",
+          "channel_path": "/discovery-hd/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Discovery HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8",
+          "variant": "HD",
+          "channel_path": "/discovery-hd/index.m3u8",
+          "tvg_id": "discovery_hd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Discovery SD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8",
+          "variant": "SD",
+          "channel_path": "/discovery-sd/index.m3u8",
+          "tvg_id": "discovery_sd"
+        }
+      ],
+      "aliases": [
+        "Discovery HD",
+        "Discovery SD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Discovery_Channel"
+      ]
+    },
+    {
+      "key": "discoveryfamily",
+      "name": "Discovery Family",
+      "path": "/discoveryfamily/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Discovery Family",
+          "url": "https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8",
+          "channel_path": "/discovery-family/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "discoveryscience",
+      "name": "Discovery Science",
+      "path": "/discoveryscience/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Discovery Science",
+          "url": "https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8",
+          "channel_path": "/discovery-science/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Discovery Science",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8",
+          "channel_path": "/discovery-science/index.m3u8",
+          "tvg_id": "discovery_science"
+        }
+      ]
+    },
+    {
+      "key": "discoveryturbo",
+      "name": "Discovery Turbo",
+      "path": "/discoveryturbo/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Discovery Turbo",
+          "url": "https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8",
+          "channel_path": "/discovery-turbo/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "disneychannel",
+      "name": "Disney Channel",
+      "path": "/disneychannel/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Disney Channel",
+          "url": "https://tvsen7.aynaott.com/disney/index.m3u8",
+          "channel_path": "/disney-channel/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "disneyxd",
+      "name": "Disney XD",
+      "path": "/disneyxd/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Disney XD",
+          "url": "https://tvsen5.aynaott.com/disneyxd/index.m3u8",
+          "channel_path": "/disney-xd/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "drama24",
+      "name": "Drama 24",
+      "path": "/drama24/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Drama 24",
+          "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8",
+          "channel_path": "/drama-24/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dreamturk",
+      "name": "Dream Turk",
+      "path": "/dreamturk/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dream Turk",
+          "url": "https://tvsen6.aynaott.com/DreamTurk/index.m3u8",
+          "channel_path": "/dream-turk/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dubaisports1",
+      "name": "Dubai Sports 1",
+      "path": "/dubaisports1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dubai Sports 1",
+          "url": "https://tvsen6.aynaott.com/dubaisports1/index.m3u8",
+          "channel_path": "/dubai-sports-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dubaisports2",
+      "name": "Dubai Sports 2",
+      "path": "/dubaisports2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dubai Sports 2",
+          "url": "https://tvsen6.aynaott.com/DubaiSports2/index.m3u8",
+          "channel_path": "/dubai-sports-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dubaisports3",
+      "name": "Dubai Sports 3",
+      "path": "/dubaisports3/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dubai Sports 3",
+          "url": "https://tvsen6.aynaott.com/DubaiSports3/index.m3u8",
+          "channel_path": "/dubai-sports-3/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dubaitv",
+      "name": "Dubai TV",
+      "path": "/dubaitv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Dubai TV",
+          "url": "https://dmieigthvllta.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/chunklist.m3u8",
+          "channel_path": "/dubai-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "dwnews",
+      "name": "DW News",
+      "path": "/dwnews/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "DW News",
+          "url": "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
+          "channel_path": "/dw-news/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "DW News",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/dw-news/index.m3u8",
+          "page_url": "https://www.jagobd.com/dwnews"
+        }
+      ]
+    },
+    {
+      "key": "dwtvasia",
+      "name": "DW TV ASIA",
+      "path": "/dwtvasia/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "DW TV ASIA",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8",
+          "channel_path": "/dw-tv-asia/index.m3u8",
+          "tvg_id": "dw_tv_asia"
+        }
+      ]
+    },
+    {
+      "key": "ekattortv",
+      "name": "Ekattor TV",
+      "path": "/ekattortv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Ekattor TV",
+          "url": "https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8",
+          "channel_path": "/ekattor-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "ekhontv",
+      "name": "Ekhon TV",
+      "path": "/ekhontv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Ekhon TV",
+          "url": "https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8",
+          "channel_path": "/ekhon-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Ekhon TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ekhon-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/ekhontv"
+        }
+      ]
+    },
+    {
+      "key": "ekusheytv",
+      "name": "Ekushey TV",
+      "path": "/ekusheytv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ETV",
+          "url": "https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8",
+          "channel_path": "/etv/index.m3u8"
+        }
+      ],
+      "aliases": [
+        "ETV"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Ekushey_Television"
+      ]
+    },
+    {
+      "key": "emanchannel",
+      "name": "Eman Channel",
+      "path": "/emanchannel/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Eman Channel",
+          "url": "https://tvsen3.aynaott.com/WHy6ffXz/index.m3u8",
+          "channel_path": "/eman-channel/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "enter10bangla",
+      "name": "Enter 10 Bangla",
+      "path": "/enter10bangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Enter 10 Bangla",
+          "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8",
+          "channel_path": "/enter-10-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "epixtv",
+      "name": "EPIX TV",
+      "path": "/epixtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "EPIX TV",
+          "url": "https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8",
+          "channel_path": "/epix-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "espn",
+      "name": "ESPN",
+      "path": "/espn/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "ESPN",
+          "url": "https://tvsen7.aynaott.com/espn/index.m3u8",
+          "channel_path": "/espn/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "euronews",
+      "name": "Euro News",
+      "path": "/euronews/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Euro News",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8",
+          "channel_path": "/euro-news/index.m3u8",
+          "tvg_id": "euro_news"
+        }
+      ]
+    },
+    {
+      "key": "eurosporthd",
+      "name": "Euro Sport HD",
+      "path": "/eurosporthd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Euro Sport HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "channel_path": "/euro-sport-hd/index.m3u8",
+          "tvg_id": "euro_sport_hd"
+        }
+      ]
+    },
+    {
+      "key": "familyjr",
+      "name": "Family JR",
+      "path": "/familyjr/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Family JR",
+          "url": "https://tvsen3.aynaott.com/25FZdZrX/index.m3u8",
+          "channel_path": "/family-jr/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "fifa",
+      "name": "FIFA+",
+      "path": "/fifa/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "FIFA+",
+          "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8",
+          "channel_path": "/fifa/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "foodnetwork",
+      "name": "Food Network",
+      "path": "/foodnetwork/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Food Network",
+          "url": "https://tvsen6.aynaott.com/foodnetworkdrtyu/index.m3u8",
+          "channel_path": "/food-network/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "fox5",
+      "name": "Fox 5",
+      "path": "/fox5/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Fox 5",
+          "url": "https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8",
+          "channel_path": "/fox-5/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "foxbusiness",
+      "name": "Fox business",
+      "path": "/foxbusiness/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Fox business",
+          "url": "https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8",
+          "channel_path": "/fox-business/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "foxnews",
+      "name": "Fox News",
+      "path": "/foxnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Fox News",
+          "url": "https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8",
+          "channel_path": "/fox-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "foxsports1",
+      "name": "Fox Sports 1",
+      "path": "/foxsports1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Fox Sports 1",
+          "url": "https://fl3.moveonjoy.com/FOX_Sports_1/index.m3u8",
+          "channel_path": "/fox-sports-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "foxweather",
+      "name": "Fox Weather",
+      "path": "/foxweather/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Fox Weather",
+          "url": "https://247wlive.foxweather.com/stream/index.m3u8",
+          "channel_path": "/fox-weather/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "france24",
+      "name": "France 24",
+      "path": "/france24/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "France 24",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/fr24.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/france-24/index.m3u8",
+          "page_url": "https://www.jagobd.com/france24"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "France 24",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/france24.m3u8",
+          "channel_path": "/france-24/index.m3u8",
+          "tvg_id": "france_24"
+        }
+      ]
+    },
+    {
+      "key": "fxtv",
+      "name": "FX TV",
+      "path": "/fxtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "FX TV",
+          "url": "https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8",
+          "channel_path": "/fx-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "geoent",
+      "name": "Geo ENT",
+      "path": "/geoent/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Geo ENT",
+          "url": "https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
+          "channel_path": "/geo-ent/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "globaltelevision",
+      "name": "Global Television",
+      "path": "/globaltelevision/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Global TV",
+          "url": "https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8",
+          "channel_path": "/global-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Global TV HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8",
+          "variant": "HD",
+          "channel_path": "/global-tv-hd/index.m3u8",
+          "tvg_id": "global_tv_hd"
+        }
+      ],
+      "aliases": [
+        "Global TV",
+        "Global TV HD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Global_Television_(Bangladeshi_TV_channel)",
+        "https://globaltvbd.com/"
+      ]
+    },
+    {
+      "key": "globaltvbangladesh",
+      "name": "Global TV Bangladesh",
+      "path": "/globaltvbangladesh/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Global TV Bangladesh",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/global-tv-bangladesh/index.m3u8",
+          "page_url": "https://www.jagobd.com/globaltelevision"
+        }
+      ]
+    },
+    {
+      "key": "goaltv",
+      "name": "Goal TV",
+      "path": "/goaltv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Goal TV",
+          "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8",
+          "channel_path": "/goal-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "goldmines",
+      "name": "Goldmines",
+      "path": "/goldmines/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Goldmines",
+          "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8",
+          "channel_path": "/goldmines/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "goldminesbollywood",
+      "name": "Goldmines Bollywood",
+      "path": "/goldminesbollywood/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Goldmines Bollywood",
+          "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8",
+          "channel_path": "/goldmines-bollywood/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "goldminesmovies",
+      "name": "Goldmines Movies",
+      "path": "/goldminesmovies/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Goldmines Movies",
+          "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+          "channel_path": "/goldmines-movies/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "golfchannel",
+      "name": "Golf Channel",
+      "path": "/golfchannel/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Golf Channel",
+          "url": "https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8",
+          "channel_path": "/golf-channel/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "gtv",
+      "name": "GTV",
+      "path": "/gtv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Gazi TV",
+          "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8",
+          "channel_path": "/gazi-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Gazi Television GTV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/gazi-television-gtv/index.m3u8",
+          "page_url": "https://www.jagobd.com/gtv"
+        }
+      ],
+      "aliases": [
+        "Gazi Television GTV",
+        "Gazi TV"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/GTV_(Bangladeshi_TV_channel)",
+        "https://gazitv.com/"
+      ]
+    },
+    {
+      "key": "hbo",
+      "name": "HBO",
+      "path": "/hbo/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "HBO",
+          "url": "https://tvsen7.aynaott.com/hbo/index.m3u8",
+          "channel_path": "/hbo/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "hbo2",
+      "name": "HBO 2",
+      "path": "/hbo2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "HBO 2",
+          "url": "https://tvsen7.aynaott.com/hbo2/index.m3u8",
+          "channel_path": "/hbo-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "hgtv",
+      "name": "HGTV",
+      "path": "/hgtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "HGTV",
+          "url": "https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8",
+          "channel_path": "/hgtv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "hidost",
+      "name": "HiDost",
+      "path": "/hidost/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "HiDost",
+          "url": "https://tvsen6.aynaott.com/6XDrdRHa/index.m3u8",
+          "channel_path": "/hidost/index.m3u8"
+        },
+        {
+          "provider": "aynaott",
+          "channel_name": "Hi Dost",
+          "url": "https://tvsen3.aynaott.com/u2VhUFwF/index.m3u8",
+          "channel_path": "/hi-dost/index.m3u8"
+        }
+      ],
+      "aliases": [
+        "Hi Dost"
+      ]
+    },
+    {
+      "key": "hindikhabar",
+      "name": "Hindi Khabar",
+      "path": "/hindikhabar/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Hindi Khabar",
+          "url": "https://tvsen7.aynaott.com/HindiKhabar/index.m3u8",
+          "channel_path": "/hindi-khabar/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "hindimovieclassic24",
+      "name": "Hindi Movie Classic 24",
+      "path": "/hindimovieclassic24/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Hindi Movie Classic 24",
+          "url": "https://vods2.aynaott.com/hindimovies/index.m3u8",
+          "channel_path": "/hindi-movie-classic-24/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "historytv",
+      "name": "HISTORY TV",
+      "path": "/historytv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "HISTORY TV",
+          "url": "https://tvsen5.aynaott.com/historyen/index.m3u8",
+          "channel_path": "/history-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "hummasala",
+      "name": "Hum Masala",
+      "path": "/hummasala/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Hum Masala",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8",
+          "channel_path": "/hum-masala/index.m3u8",
+          "tvg_id": "hum_masala"
+        }
+      ]
+    },
+    {
+      "key": "humsitarey",
+      "name": "Hum Sitarey",
+      "path": "/humsitarey/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Hum Sitarey",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8",
+          "channel_path": "/hum-sitarey/index.m3u8",
+          "tvg_id": "hum_sitarey"
+        }
+      ]
+    },
+    {
+      "key": "humtv",
+      "name": "Hum TV",
+      "path": "/humtv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Hum TV",
+          "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8",
+          "channel_path": "/hum-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Hum TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8",
+          "channel_path": "/hum-tv/index.m3u8",
+          "tvg_id": "hum_tv"
+        }
+      ]
+    },
+    {
+      "key": "ibtvusa",
+      "name": "IBTV USA",
+      "path": "/ibtvusa/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "IBTV USA",
+          "url": "https://tvsen7.aynaott.com/ibtvusa/index.m3u8",
+          "channel_path": "/ibtv-usa/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "idhd",
+      "name": "ID HD",
+      "path": "/idhd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "ID HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8",
+          "channel_path": "/id-hd/index.m3u8",
+          "tvg_id": "id_hd"
+        }
+      ]
+    },
+    {
+      "key": "ifilm",
+      "name": "Ifilm",
+      "path": "/ifilm/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Ifilm",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8",
+          "channel_path": "/ifilm/index.m3u8",
+          "tvg_id": "ifilm"
+        }
+      ]
+    },
+    {
+      "key": "inaamarbangla",
+      "name": "IN – Aamar Bangla",
+      "path": "/inaamarbangla/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN – Aamar Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-aamar-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/aamarbanglatv"
+        }
+      ]
+    },
+    {
+      "key": "inbprimebangla",
+      "name": "IN – Bprimebangla",
+      "path": "/inbprimebangla/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN – Bprimebangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Bprimebangla.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-bprimebangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/bprimebangla"
+        }
+      ]
+    },
+    {
+      "key": "inranacablemusic",
+      "name": "IN – Rana Cable Music",
+      "path": "/inranacablemusic/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN – Rana Cable Music",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-rana-cable-music/index.m3u8",
+          "page_url": "https://www.jagobd.com/ranacablemusic"
+        }
+      ]
+    },
+    {
+      "key": "inranacabletv",
+      "name": "IN – Rana Cable TV",
+      "path": "/inranacabletv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN – Rana Cable TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-rana-cable-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/ranacabletv"
+        }
+      ]
+    },
+    {
+      "key": "inamardigital",
+      "name": "IN-Amar Digital",
+      "path": "/inamardigital/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN-Amar Digital",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amardigital.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-amar-digital/index.m3u8",
+          "page_url": "https://www.jagobd.com/amardigital"
+        }
+      ]
+    },
+    {
+      "key": "inanandabarta",
+      "name": "IN-Ananda Barta",
+      "path": "/inanandabarta/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN-Ananda Barta",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandabarta.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-ananda-barta/index.m3u8",
+          "page_url": "https://www.jagobd.com/anandabarta"
+        }
+      ]
+    },
+    {
+      "key": "inexpressnews",
+      "name": "IN-Express News",
+      "path": "/inexpressnews/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN-Express News",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/expressnews.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-express-news/index.m3u8",
+          "page_url": "https://www.jagobd.com/expressnews"
+        }
+      ]
+    },
+    {
+      "key": "inzodiaktv",
+      "name": "IN-Zodiak TV",
+      "path": "/inzodiaktv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IN-Zodiak TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/zodiaktv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/in-zodiak-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/zodiaktv"
+        }
+      ]
+    },
+    {
+      "key": "independenttv",
+      "name": "Independent TV",
+      "path": "/independenttv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Independent TV",
+          "url": "https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8",
+          "channel_path": "/independent-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Independent TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8",
+          "channel_path": "/independent-tv/index.m3u8",
+          "tvg_id": "independent_tv"
+        }
+      ]
+    },
+    {
+      "key": "indiatoday",
+      "name": "India Today",
+      "path": "/indiatoday/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "India Today",
+          "url": "https://feeds.intoday.in/hltapps/api/master.m3u8",
+          "channel_path": "/india-today/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "iontvuk",
+      "name": "iON TV UK",
+      "path": "/iontvuk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "iON TV UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iontvuk.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ion-tv-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/iontvuk"
+        }
+      ]
+    },
+    {
+      "key": "iqrabangla",
+      "name": "Iqra Bangla",
+      "path": "/iqrabangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Iqra Bangla",
+          "url": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8",
+          "channel_path": "/iqra-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "iqrabanglatvuk",
+      "name": "IQRA Bangla TV UK",
+      "path": "/iqrabanglatvuk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "IQRA Bangla TV UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/iqra-bangla-tv-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/iqratv"
+        }
+      ]
+    },
+    {
+      "key": "iranpress",
+      "name": "Iran Press",
+      "path": "/iranpress/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Iran Press",
+          "url": "https://live.presstv.ir/hls/presstv_5_482/index.m3u8",
+          "channel_path": "/iran-press/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "islamchbangla",
+      "name": "Islam Ch Bangla",
+      "path": "/islamchbangla/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Islam Ch Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/islam-ch-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/islamchbangla"
+        }
+      ]
+    },
+    {
+      "key": "islamtv",
+      "name": "Islam TV",
+      "path": "/islamtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Islam TV",
+          "url": "https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8",
+          "channel_path": "/islam-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "islamictv",
+      "name": "Islamic TV",
+      "path": "/islamictv/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Islamic TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/islamic-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/islamictvbd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Islamic TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8",
+          "channel_path": "/islamic-tv/index.m3u8",
+          "tvg_id": "islamic_tv"
+        }
+      ]
+    },
+    {
+      "key": "jagonews24",
+      "name": "Jago News 24",
+      "path": "/jagonews24/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Jago News 24",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/jagonews24.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/jago-news-24/index.m3u8",
+          "page_url": "https://www.jagobd.com/jagonews24"
+        }
+      ]
+    },
+    {
+      "key": "jamunatv",
+      "name": "Jamuna TV",
+      "path": "/jamunatv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Jamuna TV",
+          "url": "https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8",
+          "channel_path": "/jamuna-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Jamuna TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8",
+          "channel_path": "/jamuna-tv/index.m3u8",
+          "tvg_id": "jamuna_tv"
+        }
+      ]
+    },
+    {
+      "key": "kbsworld",
+      "name": "KBS World",
+      "path": "/kbsworld/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "KBS World",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8",
+          "channel_path": "/kbs-world/index.m3u8",
+          "tvg_id": "kbs_world"
+        }
+      ]
+    },
+    {
+      "key": "khushboo",
+      "name": "Khushboo",
+      "path": "/khushboo/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Khushboo",
+          "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+          "channel_path": "/khushboo/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "kidspangtv",
+      "name": "Kids Pang TV",
+      "path": "/kidspangtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Kids Pang TV",
+          "url": "https://tvsen6.aynaott.com/KidsPrangTV/index.m3u8",
+          "channel_path": "/kids-pang-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "kolkatatv",
+      "name": "kolkata TV",
+      "path": "/kolkatatv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "kolkata TV",
+          "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+          "channel_path": "/kolkata-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "ktvsportplus",
+      "name": "KTV Sport Plus",
+      "path": "/ktvsportplus/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "KTV Sport Plus",
+          "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8",
+          "channel_path": "/ktv-sport-plus/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "lafftv",
+      "name": "LAFF TV",
+      "path": "/lafftv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "LAFF TV",
+          "url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
+          "channel_path": "/laff-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "lifetime",
+      "name": "LIFE TIME",
+      "path": "/lifetime/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "LIFE TIME",
+          "url": "https://tvsen7.aynaott.com/lifetime/index.m3u8",
+          "channel_path": "/life-time/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "lotusmacau",
+      "name": "Lotus Macau",
+      "path": "/lotusmacau/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Lotus Macau",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8",
+          "channel_path": "/lotus-macau/index.m3u8",
+          "tvg_id": "lotus_macau"
+        }
+      ]
+    },
+    {
+      "key": "maasrangatv",
+      "name": "Maasranga TV",
+      "path": "/maasrangatv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Maasranga TV",
+          "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8",
+          "channel_path": "/maasranga-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "madanitv",
+      "name": "MADANI TV",
+      "path": "/madanitv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "MADANI TV",
+          "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8",
+          "channel_path": "/madani-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "makkahlive",
+      "name": "Makkah Live",
+      "path": "/makkahlive/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Makkah Live",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/makkah-live/index.m3u8",
+          "page_url": "https://www.jagobd.com/makkahlive"
+        }
+      ]
+    },
+    {
+      "key": "makkahtv",
+      "name": "Makkah TV",
+      "path": "/makkahtv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Makkah TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkahtv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/makkah-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/makkahtv"
+        }
+      ]
+    },
+    {
+      "key": "manoranjanmovies",
+      "name": "Manoranjan Movies",
+      "path": "/manoranjanmovies/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Manoranjan Movies",
+          "url": "https://tvsen6.aynaott.com/vhu6qz5N/index.m3u8",
+          "channel_path": "/manoranjan-movies/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "manoranjantv",
+      "name": "Manoranjan TV",
+      "path": "/manoranjantv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Manoranjan TV",
+          "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+          "channel_path": "/manoranjan-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "marqueesportsnetwork",
+      "name": "Marquee Sports Network",
+      "path": "/marqueesportsnetwork/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Marquee Sports Network",
+          "url": "https://tvsen6.aynaott.com/MSNetworkstjhhhrts/index.m3u8",
+          "channel_path": "/marquee-sports-network/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "mastiiimusic",
+      "name": "Mastiii Music",
+      "path": "/mastiiimusic/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Mastiii Music",
+          "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
+          "channel_path": "/mastiii-music/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "matribhumitv",
+      "name": "Matri Bhumi TV",
+      "path": "/matribhumitv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Matri Bhumi TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/matri-bhumi-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/matribhumi"
+        }
+      ]
+    },
+    {
+      "key": "medinalive",
+      "name": "Medina Live",
+      "path": "/medinalive/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Medina Live",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/madina.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/medina-live/index.m3u8",
+          "page_url": "https://www.jagobd.com/medinalive"
+        }
+      ]
+    },
+    {
+      "key": "millenniumtv",
+      "name": "Millennium TV",
+      "path": "/millenniumtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Millennium TV",
+          "url": "https://tvsen3.aynaott.com/NXHj9tpa/index.m3u8",
+          "channel_path": "/millennium-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "mohonatv",
+      "name": "Mohona TV",
+      "path": "/mohonatv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Mohona TV",
+          "url": "https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8",
+          "channel_path": "/mohona-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Mohona TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8",
+          "channel_path": "/mohona-tv/index.m3u8",
+          "tvg_id": "mohona_tv"
+        }
+      ]
+    },
+    {
+      "key": "moonbugkids",
+      "name": "Moonbug Kids",
+      "path": "/moonbugkids/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Moonbug Kids",
+          "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
+          "channel_path": "/moonbug-kids/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "morethensportstv",
+      "name": "More Then Sports TV",
+      "path": "/morethensportstv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "More Then Sports TV",
+          "url": "https://tvsen6.aynaott.com/mtstv/index.m3u8",
+          "channel_path": "/more-then-sports-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "moviebangla",
+      "name": "Movie Bangla",
+      "path": "/moviebangla/index.m3u8",
+      "providers": [
+        "jagobd",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Movie Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/movie-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/moviebangla"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Movie Bangla",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8",
+          "channel_path": "/movie-bangla/index.m3u8",
+          "tvg_id": "movie_bangla"
+        }
+      ]
+    },
+    {
+      "key": "msnbcnews",
+      "name": "MSNBC News",
+      "path": "/msnbcnews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "MSNBC News",
+          "url": "https://tvsen6.aynaott.com/msnbcxfdsthsdth/index.m3u8",
+          "channel_path": "/msnbc-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "mtv",
+      "name": "MTV",
+      "path": "/mtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "MTV",
+          "url": "https://tvsen6.aynaott.com/mtv/index.m3u8",
+          "channel_path": "/mtv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "musicbangla",
+      "name": "Music Bangla",
+      "path": "/musicbangla/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Music Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/musicbangla2025.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/music-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/musicbangla"
+        }
+      ]
+    },
+    {
+      "key": "musicindia",
+      "name": "Music India",
+      "path": "/musicindia/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Music India",
+          "url": "https://tvsen3.aynaott.com/Ydvf4ppw/index.m3u8",
+          "channel_path": "/music-india/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "mytv",
+      "name": "My TV",
+      "path": "/mytv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "My TV",
+          "url": "https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8",
+          "channel_path": "/my-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "My TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/my-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/my-tv"
+        }
+      ]
+    },
+    {
+      "key": "nantv",
+      "name": "NAN TV",
+      "path": "/nantv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "NAN TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nantv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/nan-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/nantv"
+        }
+      ]
+    },
+    {
+      "key": "natgeotv",
+      "name": "Nat Geo TV",
+      "path": "/natgeotv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Nat Geo TV",
+          "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8",
+          "channel_path": "/nat-geo-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "network10",
+      "name": "Network 10",
+      "path": "/network10/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Network 10",
+          "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+          "channel_path": "/network-10/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "news1india",
+      "name": "News 1 India",
+      "path": "/news1india/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "News 1 India",
+          "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+          "channel_path": "/news-1-india/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "newsindia24x7",
+      "name": "News India 24x7",
+      "path": "/newsindia24x7/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "News India 24x7",
+          "url": "https://tvsen3.aynaott.com/vG7Wpj7e/index.m3u8",
+          "channel_path": "/news-india-24x7/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "newstimebangla",
+      "name": "News Time Bangla",
+      "path": "/newstimebangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "News Time Bangla",
+          "url": "https://tvsen6.aynaott.com/xjkX3euD/index.m3u8",
+          "channel_path": "/news-time-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "news24bd",
+      "name": "News24 BD",
+      "path": "/news24bd/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "News 24 BD",
+          "url": "https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8",
+          "channel_path": "/news-24-bd/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "News24 TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/news24-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/news24tv"
+        }
+      ],
+      "aliases": [
+        "News 24 BD",
+        "News24 TV"
+      ],
+      "identity_evidence": [
+        "https://news24bd.tv/live-tv"
+      ]
+    },
+    {
+      "key": "nexustv",
+      "name": "NEXUS TV",
+      "path": "/nexustv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "NEXUS TV",
+          "url": "https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8",
+          "channel_path": "/nexus-tv/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Nexus TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8",
+          "channel_path": "/nexus-tv/index.m3u8",
+          "tvg_id": "nexus_tv"
+        }
+      ],
+      "aliases": [
+        "Nexus TV"
+      ]
+    },
+    {
+      "key": "nflnetwork",
+      "name": "NFL Network",
+      "path": "/nflnetwork/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "NFL Network",
+          "url": "https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8",
+          "channel_path": "/nfl-network/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "nhkworld",
+      "name": "NHK World",
+      "path": "/nhkworld/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "NHK World",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8",
+          "channel_path": "/nhk-world/index.m3u8",
+          "tvg_id": "nhk_world"
+        }
+      ]
+    },
+    {
+      "key": "nrbtvcanada",
+      "name": "NRB TV | Canada",
+      "path": "/nrbtvcanada/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "NRB TV | Canada",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/nrb-tv-canada/index.m3u8",
+          "page_url": "https://www.jagobd.com/nrbtv"
+        }
+      ]
+    },
+    {
+      "key": "ntv",
+      "name": "NTV",
+      "path": "/ntv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "NTV",
+          "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
+          "channel_path": "/ntv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "ntveurope",
+      "name": "NTV Europe",
+      "path": "/ntveurope/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "NTV Europe",
+          "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8",
+          "channel_path": "/ntv-europe/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Ntv Europe",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ntv-europe/index.m3u8",
+          "page_url": "https://www.jagobd.com/ntveurope"
+        }
+      ],
+      "aliases": [
+        "Ntv Europe"
+      ]
+    },
+    {
+      "key": "oan",
+      "name": "OAN",
+      "path": "/oan/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "OAN",
+          "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8",
+          "channel_path": "/oan/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "omansportstvhd",
+      "name": "Oman Sports TV HD",
+      "path": "/omansportstvhd/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Oman Sports TV HD",
+          "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
+          "channel_path": "/oman-sports-tv-hd/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "pbskids",
+      "name": "PBS Kids",
+      "path": "/pbskids/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "PBS Kids",
+          "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8",
+          "channel_path": "/pbs-kids/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "peacetvbangla",
+      "name": "Peace TV Bangla",
+      "path": "/peacetvbangla/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Peace TV Bangla HD",
+          "url": "https://tvsen3.aynaott.com/RxGdpyu5/index.m3u8",
+          "variant": "HD",
+          "channel_path": "/peace-tv-bangla-hd/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Peace TV Bangla",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/peace-tv-bangla/index.m3u8",
+          "page_url": "https://www.jagobd.com/peacetvbangla"
+        }
+      ],
+      "aliases": [
+        "Peace TV Bangla HD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Peace_TV",
+        "https://www.peacetv.tv/"
+      ]
+    },
+    {
+      "key": "pitaaratv",
+      "name": "Pitaara TV",
+      "path": "/pitaaratv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Pitaara TV",
+          "url": "https://tvsen6.aynaott.com/pitaara/index.m3u8",
+          "channel_path": "/pitaara-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "pix11",
+      "name": "Pix 11",
+      "path": "/pix11/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Pix 11",
+          "url": "https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8",
+          "channel_path": "/pix-11/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "powerturk",
+      "name": "Power Turk",
+      "path": "/powerturk/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Power Turk",
+          "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
+          "channel_path": "/power-turk/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "primetv",
+      "name": "Prime TV",
+      "path": "/primetv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Prime TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/prime-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/primetv"
+        }
+      ]
+    },
+    {
+      "key": "ptvsports",
+      "name": "PTV Sports",
+      "path": "/ptvsports/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "PTV Sports",
+          "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8",
+          "channel_path": "/ptv-sports/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "quran",
+      "name": "Quran",
+      "path": "/quran/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Quran",
+          "url": "https://tvsen6.aynaott.com/qurantv/index.m3u8",
+          "channel_path": "/quran/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rplus",
+      "name": "R Plus",
+      "path": "/rplus/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "R Plus",
+          "url": "https://tvsen6.aynaott.com/Xehy3ZqZ/index.m3u8",
+          "channel_path": "/r-plus/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rajdhanitv",
+      "name": "Rajdhani TV",
+      "path": "/rajdhanitv/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Rajdhani TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8",
+          "channel_path": "/rajdhani-tv/index.m3u8",
+          "tvg_id": "rajdhani_tv"
+        }
+      ]
+    },
+    {
+      "key": "rdssocialtv",
+      "name": "RDS Social TV",
+      "path": "/rdssocialtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "RDS Social TV",
+          "url": "https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8",
+          "channel_path": "/rds-social-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "republicbangla",
+      "name": "Republic Bangla",
+      "path": "/republicbangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Republic Bangla",
+          "url": "https://tvsen5.aynaott.com/qRHda6ax/index.m3u8",
+          "channel_path": "/republic-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "republictvbharat",
+      "name": "Republic TV Bharat",
+      "path": "/republictvbharat/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Republic TV Bharat",
+          "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8",
+          "channel_path": "/republic-tv-bharat/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "revolt",
+      "name": "Revolt",
+      "path": "/revolt/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Revolt",
+          "url": "https://tvsen6.aynaott.com/revolt/index.m3u8",
+          "channel_path": "/revolt/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rongeentv",
+      "name": "Rongeen TV",
+      "path": "/rongeentv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Rongeen TV",
+          "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8",
+          "channel_path": "/rongeen-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rplusgold",
+      "name": "Rplus Gold",
+      "path": "/rplusgold/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Rplus Gold",
+          "url": "https://tvsen6.aynaott.com/pwVHY93j/index.m3u8",
+          "channel_path": "/rplus-gold/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rtrplaneta",
+      "name": "RTR Planeta",
+      "path": "/rtrplaneta/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "RTR Planeta",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8",
+          "channel_path": "/rtr-planeta/index.m3u8",
+          "tvg_id": "rtr_planeta"
+        }
+      ]
+    },
+    {
+      "key": "rtv",
+      "name": "RTV",
+      "path": "/rtv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "RTV",
+          "url": "https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8",
+          "channel_path": "/rtv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "RTV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/rtv/index.m3u8",
+          "page_url": "https://www.jagobd.com/rtv"
+        }
+      ]
+    },
+    {
+      "key": "rtvislam",
+      "name": "RTV Islam",
+      "path": "/rtvislam/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "RTV Islam",
+          "url": "https://protokolldns.xyz/rtvislamweb554/index.m3u8",
+          "channel_path": "/rtv-islam/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "rupshibangla",
+      "name": "Rupshi Bangla",
+      "path": "/rupshibangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Rupshi Bangla",
+          "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
+          "channel_path": "/rupshi-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "russiatoday",
+      "name": "Russia Today",
+      "path": "/russiatoday/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Russia Today",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/russia_today.m3u8",
+          "channel_path": "/russia-today/index.m3u8",
+          "tvg_id": "russia_today"
+        }
+      ]
+    },
+    {
+      "key": "satv",
+      "name": "SA TV",
+      "path": "/satv/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "SA TV",
+          "url": "https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8",
+          "channel_path": "/sa-tv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "SA TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/sa-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/satv"
+        }
+      ]
+    },
+    {
+      "key": "sadhnaprimenews",
+      "name": "Sadhna Prime News",
+      "path": "/sadhnaprimenews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sadhna Prime News",
+          "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8",
+          "channel_path": "/sadhna-prime-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "salaamchannel",
+      "name": "Salaam Channel",
+      "path": "/salaamchannel/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Salaam Channel",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/salamtvuk1.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/salaam-channel/index.m3u8",
+          "page_url": "https://www.jagobd.com/salaamchannel"
+        }
+      ]
+    },
+    {
+      "key": "sanandatv",
+      "name": "Sananda TV",
+      "path": "/sanandatv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Sananda TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/sananda-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/sanandatv"
+        }
+      ]
+    },
+    {
+      "key": "sangeetbangla",
+      "name": "Sangeet Bangla",
+      "path": "/sangeetbangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sangeet Bangla",
+          "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+          "channel_path": "/sangeet-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "saudiquran",
+      "name": "Saudi Quran",
+      "path": "/saudiquran/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Saudi Quran",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8",
+          "channel_path": "/saudi-quran/index.m3u8",
+          "tvg_id": "saudi_quran"
+        }
+      ]
+    },
+    {
+      "key": "saudisunnah",
+      "name": "Saudi Sunnah",
+      "path": "/saudisunnah/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Saudi Sunnah",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8",
+          "channel_path": "/saudi-sunnah/index.m3u8",
+          "tvg_id": "saudi_sunnah"
+        }
+      ]
+    },
+    {
+      "key": "sharjahsportstv",
+      "name": "Sharjah Sports TV",
+      "path": "/sharjahsportstv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sharjah Sports TV",
+          "url": "https://tvsen6.aynaott.com/SharjahSportsTV/index.m3u8",
+          "channel_path": "/sharjah-sports-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "shemarootv",
+      "name": "Shemaroo TV",
+      "path": "/shemarootv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Shemaroo TV",
+          "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+          "channel_path": "/shemaroo-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "shikortvcanada",
+      "name": "Shikor TV Canada",
+      "path": "/shikortvcanada/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Shikor TV Canada",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/shikortv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/shikor-tv-canada/index.m3u8",
+          "page_url": "https://www.jagobd.com/shikortv"
+        }
+      ]
+    },
+    {
+      "key": "skycinemaanimation",
+      "name": "SKY CINEMA ANIMATION",
+      "path": "/skycinemaanimation/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "SKY CINEMA ANIMATION",
+          "url": "https://tvsen7.aynaott.com/skycinemanimation/index.m3u8",
+          "channel_path": "/sky-cinema-animation/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "skynews",
+      "name": "Sky News",
+      "path": "/skynews/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sky News",
+          "url": "https://tvsen5.aynaott.com/skynews/index.m3u8",
+          "channel_path": "/sky-news/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "skynewsweather",
+      "name": "Sky News Weather",
+      "path": "/skynewsweather/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sky News Weather",
+          "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
+          "channel_path": "/sky-news-weather/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "somoytv",
+      "name": "Somoy TV",
+      "path": "/somoytv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Somoy TV",
+          "url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
+          "channel_path": "/somoy-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "sonyaath",
+      "name": "Sony AATH",
+      "path": "/sonyaath/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sony AATH",
+          "url": "https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8",
+          "channel_path": "/sony-aath/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Aath",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8",
+          "channel_path": "/sony-aath/index.m3u8",
+          "tvg_id": "sony_aath"
+        }
+      ],
+      "aliases": [
+        "Sony Aath"
+      ]
+    },
+    {
+      "key": "sonyentertainmenttelevision",
+      "name": "Sony Entertainment Television",
+      "path": "/sonyentertainmenttelevision/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Entertainmaint HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8",
+          "variant": "HD",
+          "channel_path": "/sony-entertainmaint-hd/index.m3u8",
+          "tvg_id": "sony_entertainmaint_hd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Entertainmaint SD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8",
+          "variant": "SD",
+          "channel_path": "/sony-entertainmaint-sd/index.m3u8",
+          "tvg_id": "sony_entertainmaint_sd"
+        }
+      ],
+      "aliases": [
+        "Sony Entertainmaint HD",
+        "Sony Entertainmaint SD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Sony_Entertainment_Television"
+      ]
+    },
+    {
+      "key": "sonymax",
+      "name": "Sony Max",
+      "path": "/sonymax/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Max",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8",
+          "channel_path": "/sony-max/index.m3u8",
+          "tvg_id": "sony_max"
+        }
+      ]
+    },
+    {
+      "key": "sonymax2",
+      "name": "Sony Max 2",
+      "path": "/sonymax2/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Max 2",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8",
+          "channel_path": "/sony-max-2/index.m3u8",
+          "tvg_id": "sony_max_2"
+        }
+      ]
+    },
+    {
+      "key": "sonymaxhd",
+      "name": "Sony Max HD",
+      "path": "/sonymaxhd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Max HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
+          "channel_path": "/sony-max-hd/index.m3u8",
+          "tvg_id": "sony_max_hd"
+        }
+      ]
+    },
+    {
+      "key": "sonypixhd",
+      "name": "Sony Pix HD",
+      "path": "/sonypixhd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Pix HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8",
+          "channel_path": "/sony-pix-hd/index.m3u8",
+          "tvg_id": "sony_pix_hd"
+        }
+      ]
+    },
+    {
+      "key": "sonysabhd",
+      "name": "Sony SAB HD",
+      "path": "/sonysabhd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony SAB HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8",
+          "channel_path": "/sony-sab-hd/index.m3u8",
+          "tvg_id": "sony_sab_hd"
+        }
+      ]
+    },
+    {
+      "key": "sonysportsten1hd",
+      "name": "Sony Sports Ten 1 HD",
+      "path": "/sonysportsten1hd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Sports Ten 1 HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
+          "channel_path": "/sony-sports-ten-1-hd/index.m3u8",
+          "tvg_id": "sony_sports_ten_1_hd"
+        }
+      ]
+    },
+    {
+      "key": "sonysportsten2hd",
+      "name": "Sony Sports Ten 2 HD",
+      "path": "/sonysportsten2hd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Sports Ten 2 HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8",
+          "channel_path": "/sony-sports-ten-2-hd/index.m3u8",
+          "tvg_id": "sony_sports_ten_2_hd"
+        }
+      ]
+    },
+    {
+      "key": "sonysportsten5hd",
+      "name": "Sony Sports Ten 5 HD",
+      "path": "/sonysportsten5hd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Sony Sports Ten 5 HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8",
+          "channel_path": "/sony-sports-ten-5-hd/index.m3u8",
+          "tvg_id": "sony_sports_ten_5_hd"
+        }
+      ]
+    },
+    {
+      "key": "sportsfirsttv",
+      "name": "Sports First TV",
+      "path": "/sportsfirsttv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sports First TV",
+          "url": "https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8",
+          "channel_path": "/sports-first-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "sportsfishingtv",
+      "name": "Sports Fishing TV",
+      "path": "/sportsfishingtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sports Fishing TV",
+          "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8",
+          "channel_path": "/sports-fishing-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "sportv",
+      "name": "Sportv",
+      "path": "/sportv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Sportv",
+          "url": "https://tvsen7.aynaott.com/shagor-backup/index.m3u8",
+          "channel_path": "/sportv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "starnews",
+      "name": "Star News",
+      "path": "/starnews/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Star News",
+          "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/1701.m3u8",
+          "channel_path": "/star-news/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Star News HD",
+          "url": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8",
+          "variant": "HD",
+          "channel_path": "/star-news-hd/index.m3u8",
+          "tvg_id": "star_news_hd"
+        }
+      ],
+      "aliases": [
+        "Star News HD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/Star_News_(Bangladesh)"
+      ]
+    },
+    {
+      "key": "sunnah",
+      "name": "SUNNAH",
+      "path": "/sunnah/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "SUNNAH",
+          "url": "https://tvsen6.aynaott.com/sunnahtv/index.m3u8",
+          "channel_path": "/sunnah/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "syfytv",
+      "name": "SYFY TV",
+      "path": "/syfytv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "SYFY TV",
+          "url": "https://tvsen6.aynaott.com/syfy/index.m3u8",
+          "channel_path": "/syfy-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tsportshd",
+      "name": "T Sports HD",
+      "path": "/tsportshd/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "T Sports HD",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "channel_path": "/t-sports-hd/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "taazatv",
+      "name": "Taaza TV",
+      "path": "/taazatv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Taaza TV",
+          "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+          "channel_path": "/taaza-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "talksport",
+      "name": "Talk Sport",
+      "path": "/talksport/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Talk Sport",
+          "url": "https://tvsen6.aynaott.com/talkSPORTAdsdgsdfg/index.m3u8",
+          "channel_path": "/talk-sport/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "taqbeer",
+      "name": "TAQBEER",
+      "path": "/taqbeer/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TAQBEER",
+          "url": "https://tvsen7.aynaott.com/takbeer/index.m3u8",
+          "channel_path": "/taqbeer/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tbs",
+      "name": "TBS",
+      "path": "/tbs/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TBS",
+          "url": "https://tvsen6.aynaott.com/tbs/index.m3u8",
+          "channel_path": "/tbs/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "teennick",
+      "name": "Teen Nick",
+      "path": "/teennick/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Teen Nick",
+          "url": "https://tvsen7.aynaott.com/teennick/index.m3u8",
+          "channel_path": "/teen-nick/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tehelkatv",
+      "name": "Tehelka TV",
+      "path": "/tehelkatv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Tehelka TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tehelkatv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/tehelka-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/tehelkatv"
+        }
+      ]
+    },
+    {
+      "key": "tencrickethd",
+      "name": "Ten Cricket HD",
+      "path": "/tencrickethd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Ten Cricket HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8",
+          "channel_path": "/ten-cricket-hd/index.m3u8",
+          "tvg_id": "ten_cricket_hd"
+        }
+      ]
+    },
+    {
+      "key": "testlivetv",
+      "name": "Test Live TV",
+      "path": "/testlivetv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Test Live TV",
+          "url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8",
+          "channel_path": "/test-live-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "theq",
+      "name": "TheQ",
+      "path": "/theq/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TheQ",
+          "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+          "channel_path": "/theq/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "thikana",
+      "name": "Thikana",
+      "path": "/thikana/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Thikana",
+          "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8",
+          "channel_path": "/thikana/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "timetvusa",
+      "name": "Time TV USA",
+      "path": "/timetvusa/index.m3u8",
+      "providers": [
+        "aynaott",
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TIME TV USA",
+          "url": "https://tvsen7.aynaott.com/timetv/index.m3u8",
+          "channel_path": "/time-tv-usa/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Time Televison | USA",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/timetvusa.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/time-televison-usa/index.m3u8",
+          "page_url": "https://www.jagobd.com/timetv"
+        }
+      ],
+      "aliases": [
+        "Time Televison | USA",
+        "TIME TV USA"
+      ],
+      "identity_evidence": [
+        "https://timetvusa.com/"
+      ]
+    },
+    {
+      "key": "tlc",
+      "name": "TLC",
+      "path": "/tlc/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TLC HD",
+          "url": "https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8",
+          "variant": "HD",
+          "channel_path": "/tlc-hd/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "TLC HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8",
+          "variant": "HD",
+          "channel_path": "/tlc-hd/index.m3u8",
+          "tvg_id": "tlc_hd"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "TLC SD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8",
+          "variant": "SD",
+          "channel_path": "/tlc-sd/index.m3u8",
+          "tvg_id": "tlc_sd"
+        }
+      ],
+      "aliases": [
+        "TLC HD",
+        "TLC SD"
+      ],
+      "identity_evidence": [
+        "https://en.wikipedia.org/wiki/TLC_(TV_network)"
+      ]
+    },
+    {
+      "key": "tntsport1",
+      "name": "TNT Sport 1",
+      "path": "/tntsport1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TNT Sport 1",
+          "url": "https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8",
+          "channel_path": "/tnt-sport-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "travelchannel",
+      "name": "Travel Channel",
+      "path": "/travelchannel/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Travel Channel",
+          "url": "https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8",
+          "channel_path": "/travel-channel/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "travelxp",
+      "name": "Travel XP",
+      "path": "/travelxp/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Travel XP",
+          "url": "https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8",
+          "channel_path": "/travel-xp/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "trtworld",
+      "name": "TRT World",
+      "path": "/trtworld/index.m3u8",
+      "providers": [
+        "aynaott",
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TRT World",
+          "url": "https://tvsen7.aynaott.com/TRTWorldHD/index.m3u8",
+          "channel_path": "/trt-world/index.m3u8"
+        },
+        {
+          "provider": "sm_iptv",
+          "channel_name": "TRT World",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/trt_world.m3u8",
+          "channel_path": "/trt-world/index.m3u8",
+          "tvg_id": "trt_world"
+        }
+      ]
+    },
+    {
+      "key": "tsn1",
+      "name": "TSN 1",
+      "path": "/tsn1/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TSN 1",
+          "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8",
+          "channel_path": "/tsn-1/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tsn2",
+      "name": "TSN 2",
+      "path": "/tsn2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TSN 2",
+          "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8",
+          "channel_path": "/tsn-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tsn3",
+      "name": "TSN 3",
+      "path": "/tsn3/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TSN 3",
+          "url": "https://tvsen7.aynaott.com/tsn3/index.m3u8",
+          "channel_path": "/tsn-3/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "turboindia",
+      "name": "Turbo India",
+      "path": "/turboindia/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Turbo India",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8",
+          "channel_path": "/turbo-india/index.m3u8",
+          "tvg_id": "turbo_india"
+        }
+      ]
+    },
+    {
+      "key": "tvone",
+      "name": "TV ONE",
+      "path": "/tvone/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TV ONE",
+          "url": "https://tvsen6.aynaott.com/tvone/index.m3u8",
+          "channel_path": "/tv-one/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tvoneuk",
+      "name": "TV ONE UK",
+      "path": "/tvoneuk/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "TV ONE UK",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/tvoneuksni.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/tv-one-uk/index.m3u8",
+          "page_url": "https://www.jagobd.com/tv-one-uk"
+        }
+      ]
+    },
+    {
+      "key": "tv5monde",
+      "name": "TV5 Monde",
+      "path": "/tv5monde/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "TV5 Monde",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8",
+          "channel_path": "/tv5-monde/index.m3u8",
+          "tvg_id": "tv5_monde"
+        }
+      ]
+    },
+    {
+      "key": "tv9bangla",
+      "name": "TV9 Bangla",
+      "path": "/tv9bangla/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TV9 Bangla",
+          "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8",
+          "channel_path": "/tv9-bangla/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tv9bharatvarsh",
+      "name": "TV9 Bharatvarsh",
+      "path": "/tv9bharatvarsh/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TV9 Bharatvarsh",
+          "url": "https://tvsen3.aynaott.com/v9NqPxRd/index.m3u8",
+          "channel_path": "/tv9-bharatvarsh/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tvcarabickids",
+      "name": "TVC Arabic Kids",
+      "path": "/tvcarabickids/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TVC Arabic Kids",
+          "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8",
+          "channel_path": "/tvc-arabic-kids/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "tvcaribkidsteens",
+      "name": "TVCARiB Kids & Teens",
+      "path": "/tvcaribkidsteens/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "TVCARiB Kids & Teens",
+          "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8",
+          "channel_path": "/tvcarib-kids-teens/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "unwebtv",
+      "name": "UN WEB TV",
+      "path": "/unwebtv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "UN WEB TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/untv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/un-web-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/unwebtv"
+        }
+      ]
+    },
+    {
+      "key": "usatv",
+      "name": "USA TV",
+      "path": "/usatv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "USA TV",
+          "url": "https://tvsen7.aynaott.com/USA/index.m3u8",
+          "channel_path": "/usa-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "varendratv",
+      "name": "Varendra TV",
+      "path": "/varendratv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Varendra TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/varendratv.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/varendra-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/varendra-tv"
+        }
+      ]
+    },
+    {
+      "key": "voa52documentary",
+      "name": "VOA 52 Documentary",
+      "path": "/voa52documentary/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "VOA 52 Documentary",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voadoc.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/voa-52-documentary/index.m3u8",
+          "page_url": "https://www.jagobd.com/voa52documentary"
+        }
+      ]
+    },
+    {
+      "key": "voiceofamericavoatv",
+      "name": "Voice of America | VOA TV",
+      "path": "/voiceofamericavoatv/index.m3u8",
+      "providers": [
+        "jagobd"
+      ],
+      "sources": [
+        {
+          "provider": "jagobd",
+          "channel_name": "Voice of America | VOA TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/voa.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/voice-of-america-voa-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/voatv"
+        }
+      ]
+    },
+    {
+      "key": "vtvusa",
+      "name": "VTV USA",
+      "path": "/vtvusa/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "VTV USA",
+          "url": "https://tvsen7.aynaott.com/vtvusa/index.m3u8",
+          "channel_path": "/vtv-usa/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "weatherspy",
+      "name": "Weather SPY",
+      "path": "/weatherspy/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Weather SPY",
+          "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8",
+          "channel_path": "/weather-spy/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "wildtv",
+      "name": "Wild TV",
+      "path": "/wildtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Wild TV",
+          "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8",
+          "channel_path": "/wild-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "willowsports2",
+      "name": "Willow Sports 2",
+      "path": "/willowsports2/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Willow Sports 2",
+          "url": "https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8",
+          "channel_path": "/willow-sports-2/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "willowtv",
+      "name": "Willow TV",
+      "path": "/willowtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Willow TV",
+          "url": "https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8",
+          "channel_path": "/willow-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "wion",
+      "name": "Wion",
+      "path": "/wion/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Wion",
+          "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+          "channel_path": "/wion/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "worldmuzzik",
+      "name": "World Muzzik",
+      "path": "/worldmuzzik/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "World Muzzik",
+          "url": "https://muzzik-live.morescreens.com/mts-5/playlist.m3u8",
+          "channel_path": "/world-muzzik/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "worldwartv",
+      "name": "World War TV",
+      "path": "/worldwartv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "World War TV",
+          "url": "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
+          "channel_path": "/world-war-tv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "xtremsports",
+      "name": "Xtrem Sports",
+      "path": "/xtremsports/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Xtrem Sports",
+          "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8",
+          "channel_path": "/xtrem-sports/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "ytv",
+      "name": "YTV",
+      "path": "/ytv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "YTV",
+          "url": "https://tvsen6.aynaott.com/ytv/index.m3u8",
+          "channel_path": "/ytv/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "zee24ghanta",
+      "name": "Zee 24 Ghanta",
+      "path": "/zee24ghanta/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Zee 24 Ghanta",
+          "url": "https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8",
+          "channel_path": "/zee-24-ghanta/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "zeeaction",
+      "name": "Zee Action",
+      "path": "/zeeaction/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Action",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8",
+          "channel_path": "/zee-action/index.m3u8",
+          "tvg_id": "zee_action"
+        }
+      ]
+    },
+    {
+      "key": "zeeanmol",
+      "name": "Zee Anmol",
+      "path": "/zeeanmol/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Anmol",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8",
+          "channel_path": "/zee-anmol/index.m3u8",
+          "tvg_id": "zee_anmol"
+        }
+      ]
+    },
+    {
+      "key": "zeebangla",
+      "name": "Zee Bangla",
+      "path": "/zeebangla/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Bangla",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8",
+          "channel_path": "/zee-bangla/index.m3u8",
+          "tvg_id": "zee_bangla"
+        }
+      ]
+    },
+    {
+      "key": "zeebanglacinema",
+      "name": "Zee Bangla Cinema",
+      "path": "/zeebanglacinema/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Bangla Cinema",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
+          "channel_path": "/zee-bangla-cinema/index.m3u8",
+          "tvg_id": "zee_bangla_cinema"
+        }
+      ]
+    },
+    {
+      "key": "zeebanglasonar",
+      "name": "Zee Bangla Sonar",
+      "path": "/zeebanglasonar/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Zee Bangla Sonar",
+          "url": "https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8",
+          "channel_path": "/zee-bangla-sonar/index.m3u8"
+        }
+      ]
+    },
+    {
+      "key": "zeecafehd",
+      "name": "Zee Cafe HD",
+      "path": "/zeecafehd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Cafe HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8",
+          "channel_path": "/zee-cafe-hd/index.m3u8",
+          "tvg_id": "zee_cafe_hd"
+        }
+      ]
+    },
+    {
+      "key": "zeecinemahd",
+      "name": "Zee Cinema HD",
+      "path": "/zeecinemahd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee Cinema HD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8",
+          "channel_path": "/zee-cinema-hd/index.m3u8",
+          "tvg_id": "zee_cinema_hd"
+        }
+      ]
+    },
+    {
+      "key": "zeetv",
+      "name": "Zee TV",
+      "path": "/zeetv/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zee TV",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8",
+          "channel_path": "/zee-tv/index.m3u8",
+          "tvg_id": "zee_tv"
+        }
+      ]
+    },
+    {
+      "key": "zingsd",
+      "name": "Zing SD",
+      "path": "/zingsd/index.m3u8",
+      "providers": [
+        "sm_iptv"
+      ],
+      "sources": [
+        {
+          "provider": "sm_iptv",
+          "channel_name": "Zing SD",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8",
+          "channel_path": "/zing-sd/index.m3u8",
+          "tvg_id": "zing_sd"
+        }
+      ]
+    },
+    {
+      "key": "zoomtv",
+      "name": "Zoom TV",
+      "path": "/zoomtv/index.m3u8",
+      "providers": [
+        "aynaott"
+      ],
+      "sources": [
+        {
+          "provider": "aynaott",
+          "channel_name": "Zoom TV",
+          "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
+          "channel_path": "/zoom-tv/index.m3u8"
+        }
+      ]
+    }
+  ]
+}

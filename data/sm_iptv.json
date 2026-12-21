@@ -1,0 +1,731 @@
+{
+  "provider": "sm_iptv",
+  "complete": true,
+  "channel_count": 72,
+  "failure_count": 0,
+  "channels": [
+    {
+      "name": "Ten Cricket HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8",
+      "tvg_id": "ten_cricket_hd",
+      "path": "/ten-cricket-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Sports Ten 5 HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8",
+      "tvg_id": "sony_sports_ten_5_hd",
+      "path": "/sony-sports-ten-5-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Sports Ten 2 HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8",
+      "tvg_id": "sony_sports_ten_2_hd",
+      "path": "/sony-sports-ten-2-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Sports Ten 1 HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
+      "tvg_id": "sony_sports_ten_1_hd",
+      "path": "/sony-sports-ten-1-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Euro Sport HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+      "tvg_id": "euro_sport_hd",
+      "path": "/euro-sport-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Star News HD",
+      "m3u8": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8",
+      "tvg_id": "star_news_hd",
+      "path": "/star-news-hd/index.m3u8",
+      "all_urls": [
+        "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=star_news&sm=.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "KBS World",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8",
+      "tvg_id": "kbs_world",
+      "path": "/kbs-world/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/kbs_world.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "NHK World",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8",
+      "tvg_id": "nhk_world",
+      "path": "/nhk-world/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/nhk_world.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "CNA",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8",
+      "tvg_id": "cna",
+      "path": "/cna/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/cna_sd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "CNN",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8",
+      "tvg_id": "cnn",
+      "path": "/cnn/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/cnn_sd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Jamuna TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8",
+      "tvg_id": "jamuna_tv",
+      "path": "/jamuna-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Channel 24",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8",
+      "tvg_id": "channel_24",
+      "path": "/channel-24/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Independent TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8",
+      "tvg_id": "independent_tv",
+      "path": "/independent-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "France 24",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/france24.m3u8",
+      "tvg_id": "france_24",
+      "path": "/france-24/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/france24.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Euro News",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8",
+      "tvg_id": "euro_news",
+      "path": "/euro-news/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/euro_news.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "CGTN",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/cgtn.m3u8",
+      "tvg_id": "cgtn",
+      "path": "/cgtn/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/cgtn.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "TV5 Monde",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8",
+      "tvg_id": "tv5_monde",
+      "path": "/tv5-monde/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/tv5_monde.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "TRT World",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/trt_world.m3u8",
+      "tvg_id": "trt_world",
+      "path": "/trt-world/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/trt_world.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Russia Today",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/russia_today.m3u8",
+      "tvg_id": "russia_today",
+      "path": "/russia-today/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/russia_today.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "DW TV ASIA",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8",
+      "tvg_id": "dw_tv_asia",
+      "path": "/dw-tv-asia/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/dw_tv_asia.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "RTR Planeta",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8",
+      "tvg_id": "rtr_planeta",
+      "path": "/rtr-planeta/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/rtr_planeta.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Anmol",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8",
+      "tvg_id": "zee_anmol",
+      "path": "/zee-anmol/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_anmol_h8tq4lm2rv6wz1p.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Cafe HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8",
+      "tvg_id": "zee_cafe_hd",
+      "path": "/zee-cafe-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_café_f4rn9wp5kx2tm7v.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Bangla",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8",
+      "tvg_id": "zee_bangla",
+      "path": "/zee-bangla/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_a5dz1rb8wt4mk7p.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Aath",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8",
+      "tvg_id": "sony_aath",
+      "path": "/sony-aath/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony SAB HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8",
+      "tvg_id": "sony_sab_hd",
+      "path": "/sony-sab-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Entertainmaint HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8",
+      "tvg_id": "sony_entertainmaint_hd",
+      "path": "/sony-entertainmaint-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_ent_hd_k7nm9px2qw4vz8a.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Entertainmaint SD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8",
+      "tvg_id": "sony_entertainmaint_sd",
+      "path": "/sony-entertainmaint-sd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8",
+      "tvg_id": "zee_tv",
+      "path": "/zee-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "And TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8",
+      "tvg_id": "and_tv",
+      "path": "/and-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Hum TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8",
+      "tvg_id": "hum_tv",
+      "path": "/hum-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Hum Sitarey",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8",
+      "tvg_id": "hum_sitarey",
+      "path": "/hum-sitarey/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Islamic TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8",
+      "tvg_id": "islamic_tv",
+      "path": "/islamic-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/islamic_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Channel 1 HD",
+      "m3u8": "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8",
+      "tvg_id": "channel_1_hd",
+      "path": "/channel-1-hd/index.m3u8",
+      "all_urls": [
+        "https://2nd.sm-monirul.top/@sm_iptv_bd/live.php?id=channel_1&sm=.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Channel S HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8",
+      "tvg_id": "channel_s_hd",
+      "path": "/channel-s-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Rajdhani TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8",
+      "tvg_id": "rajdhani_tv",
+      "path": "/rajdhani-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Nexus TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8",
+      "tvg_id": "nexus_tv",
+      "path": "/nexus-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Mohona TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8",
+      "tvg_id": "mohona_tv",
+      "path": "/mohona-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Global TV HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8",
+      "tvg_id": "global_tv_hd",
+      "path": "/global-tv-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Channel 9",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8",
+      "tvg_id": "channel_9",
+      "path": "/channel-9/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Bijoy TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8",
+      "tvg_id": "bijoy_tv",
+      "path": "/bijoy-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Bangla TV HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8",
+      "tvg_id": "bangla_tv_hd",
+      "path": "/bangla-tv-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Asian TV",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8",
+      "tvg_id": "asian_tv",
+      "path": "/asian-tv/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Al Jazeera",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8",
+      "tvg_id": "al_jazeera",
+      "path": "/al-jazeera/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Cartoon Network HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8",
+      "tvg_id": "cartoon_network_hd",
+      "path": "/cartoon-network-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/cn_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Discovery HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8",
+      "tvg_id": "discovery_hd",
+      "path": "/discovery-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Ifilm",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8",
+      "tvg_id": "ifilm",
+      "path": "/ifilm/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/i_flim.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zing SD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8",
+      "tvg_id": "zing_sd",
+      "path": "/zing-sd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Action",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8",
+      "tvg_id": "zee_action",
+      "path": "/zee-action/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Bangla Cinema",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
+      "tvg_id": "zee_bangla_cinema",
+      "path": "/zee-bangla-cinema/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Max",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8",
+      "tvg_id": "sony_max",
+      "path": "/sony-max/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Pix HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8",
+      "tvg_id": "sony_pix_hd",
+      "path": "/sony-pix-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "B4u Music",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8",
+      "tvg_id": "b4u_music",
+      "path": "/b4u-music/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "B4u Movies",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8",
+      "tvg_id": "b4u_movies",
+      "path": "/b4u-movies/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/b4u_movies.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Zee Cinema HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8",
+      "tvg_id": "zee_cinema_hd",
+      "path": "/zee-cinema-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/zee_cinema_hd_t4tm1xp7lv5fd9z.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "And Picture",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8",
+      "tvg_id": "and_picture",
+      "path": "/and-picture/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Movie Bangla",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8",
+      "tvg_id": "movie_bangla",
+      "path": "/movie-bangla/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/movie_bangla.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Lotus Macau",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8",
+      "tvg_id": "lotus_macau",
+      "path": "/lotus-macau/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/lotus_macau_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Max 2",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8",
+      "tvg_id": "sony_max_2",
+      "path": "/sony-max-2/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Sony Max HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
+      "tvg_id": "sony_max_hd",
+      "path": "/sony-max-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Saudi Sunnah",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8",
+      "tvg_id": "saudi_sunnah",
+      "path": "/saudi-sunnah/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/saudi_sunnah.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Saudi Quran",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8",
+      "tvg_id": "saudi_quran",
+      "path": "/saudi-quran/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/saudi_quran.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Hum Masala",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8",
+      "tvg_id": "hum_masala",
+      "path": "/hum-masala/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Turbo India",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8",
+      "tvg_id": "turbo_india",
+      "path": "/turbo-india/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "TLC HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8",
+      "tvg_id": "tlc_hd",
+      "path": "/tlc-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "ID HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8",
+      "tvg_id": "id_hd",
+      "path": "/id-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Discovery Science",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8",
+      "tvg_id": "discovery_science",
+      "path": "/discovery-science/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Animal Planet HD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8",
+      "tvg_id": "animal_planet_hd",
+      "path": "/animal-planet-hd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Discovery SD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8",
+      "tvg_id": "discovery_sd",
+      "path": "/discovery-sd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Animal Planet SD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8",
+      "tvg_id": "animal_planet_sd",
+      "path": "/animal-planet-sd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "Arirang World",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8",
+      "tvg_id": "arirang_world",
+      "path": "/arirang-world/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8"
+      ],
+      "provider": "sm_iptv"
+    },
+    {
+      "name": "TLC SD",
+      "m3u8": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8",
+      "tvg_id": "tlc_sd",
+      "path": "/tlc-sd/index.m3u8",
+      "all_urls": [
+        "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8"
+      ],
+      "provider": "sm_iptv"
+    }
+  ],
+  "failures": [],
+  "source_url": "https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/ottpl_sm.m3u",
+  "scraped_at": "2026-12-21T10:32:05.945518+00:00"
+}
