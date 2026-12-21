@@ -138,9 +138,16 @@ def create_app(
         f"http://127.0.0.1:{server_port}",
         f"http://localhost:{server_port}",
     }
-    configured_origins = allowed_origins or _configured_remote_origins(
-        os.environ.get("STREAM_CONTROL_ALLOWED_ORIGINS")
+    configured_origins = (
+        allowed_origins
+        if allowed_origins is not None
+        else _configured_remote_origins(os.environ.get("STREAM_CONTROL_ALLOWED_ORIGINS"))
     )
+    railway_domain = os.environ.get("RAILWAY_PUBLIC_DOMAIN", "").strip()
+    if railway_domain:
+        configured_origins = configured_origins | _configured_remote_origins(
+            f"https://{railway_domain}"
+        )
     permitted_origins = local_origins | configured_origins
     permitted_hosts = {origin.split("://", 1)[1] for origin in permitted_origins}
     state_lock = threading.RLock()
