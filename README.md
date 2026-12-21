@@ -85,8 +85,9 @@ in Railway (never commit secrets):
 | `STREAM_CONTROL_ALLOWED_ORIGINS` | Exact public HTTPS origin, e.g. `https://your-service.up.railway.app` |
 
 Generate the Railway domain first, then set its exact HTTPS origin in
-`STREAM_CONTROL_ALLOWED_ORIGINS`. Configure the service health check path as
-`/healthz`. Add a Railway Volume mounted at `/app/data` so scraped catalogues
+`STREAM_CONTROL_ALLOWED_ORIGINS` if using a custom domain. The generated
+`RAILWAY_PUBLIC_DOMAIN` is detected and allowed automatically. Configure the
+service health check path as `/healthz`. Add a Railway Volume mounted at `/app/data` so scraped catalogues
 survive deploys and restarts. Keep one replica because the 30-minute scraper runs
 inside the app process. After the first deployment, sign in and run **Collect all**
 once; scheduled collection then runs every 30 minutes.
@@ -118,10 +119,11 @@ they are grouped only when the alias registry explicitly confirms they are the s
 channel. Numbered channels and distinct regional services (for example, Channel S
 UK versus Channel S BD) remain separate.
 Each merged channel also has a `path` such as `/gtv/index.m3u8`. When multiple
-providers offer that channel, this path checks each upstream manifest in order and
-redirects to the first response containing a valid HLS playlist. The check is limited
-to the manifest; media segments still load directly from the provider and do not pass
-through this server. A later segment failure cannot trigger another redirect.
+providers offer that channel, this path checks their upstream manifests concurrently
+and redirects to the first response containing a valid HLS playlist, regardless of
+catalogue order. The check is limited to the manifest; media segments still load
+directly from the provider and do not pass through this server. A later segment
+failure cannot trigger another redirect.
 Jagobd playlist validation accepts one provider-supplied path prefix before the
 channel stream path while continuing to reject additional path segments.
 Jagobd requests use the Worker-compatible browser-style User-Agent. If a new
