@@ -84,7 +84,7 @@ def _validate_source_url(value: str, allowed_hosts: set[str]) -> urllib.parse.Sp
     return parsed
 
 
-def _fetch(
+def _fetch_with_url(
     value: str,
     *,
     allowed_hosts: set[str],
@@ -93,7 +93,7 @@ def _fetch(
     max_bytes: int = MAX_RESPONSE_BYTES,
     timeout: float = 10.0,
     allow_redirects: bool = False,
-) -> tuple[bytes, Any]:
+) -> tuple[bytes, Any, str]:
     _validate_source_url(value, allowed_hosts)
     headers = {
         "Accept": "application/json,text/html,*/*",
@@ -109,7 +109,8 @@ def _fetch(
             data = response.read(max_bytes + 1)
             if len(data) > max_bytes:
                 raise ProviderError("Provider response exceeded the configured size limit.")
-            return data, response.headers
+            final_url = response.geturl() if hasattr(response, "geturl") else value
+            return data, response.headers, final_url
     except urllib.error.HTTPError as error:
         if 300 <= error.code < 400:
             raise ProviderError("Provider redirect was rejected.") from error
@@ -118,6 +119,28 @@ def _fetch(
         raise ProviderError("Provider request failed.") from error
     except TimeoutError as error:
         raise ProviderError("Provider request timed out.") from error
+
+
+def _fetch(
+    value: str,
+    *,
+    allowed_hosts: set[str],
+    referer: str | None = None,
+    user_agent: str = USER_AGENT,
+    max_bytes: int = MAX_RESPONSE_BYTES,
+    timeout: float = 10.0,
+    allow_redirects: bool = False,
+) -> tuple[bytes, Any]:
+    data, headers, _ = _fetch_with_url(
+        value,
+        allowed_hosts=allowed_hosts,
+        referer=referer,
+        user_agent=user_agent,
+        max_bytes=max_bytes,
+        timeout=timeout,
+        allow_redirects=allow_redirects,
+    )
+    return data, headers
 
 
 def _decode(data: bytes) -> str:

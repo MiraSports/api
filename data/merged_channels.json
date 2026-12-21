@@ -1,7 +1,7 @@
 {
   "provider": "merged",
   "schema_version": 1,
-  "scraped_at": "2026-12-21T10:32:05.950129+00:00",
+  "scraped_at": "2026-12-21T12:51:17.297509+00:00",
   "complete": false,
   "channel_count": 315,
   "source_count": 369,
@@ -13,7 +13,7 @@
       "complete": true,
       "channel_count": 229,
       "failure_count": 0,
-      "scraped_at": "2026-12-21T10:28:09.016239+00:00"
+      "scraped_at": "2026-12-21T12:47:20.868274+00:00"
     },
     {
       "provider": "jagobd",
@@ -21,7 +21,7 @@
       "complete": false,
       "channel_count": 68,
       "failure_count": 44,
-      "scraped_at": "2026-12-21T10:32:05.400245+00:00"
+      "scraped_at": "2026-12-21T12:51:16.763370+00:00"
     },
     {
       "provider": "sm_iptv",
@@ -29,7 +29,7 @@
       "complete": true,
       "channel_count": 72,
       "failure_count": 0,
-      "scraped_at": "2026-12-21T10:32:05.945518+00:00"
+      "scraped_at": "2026-12-21T12:51:17.291844+00:00"
     }
   ],
   "channels": [
@@ -2014,8 +2014,7 @@
       "name": "DW News",
       "path": "/dwnews/index.m3u8",
       "providers": [
-        "aynaott",
-        "jagobd"
+        "aynaott"
       ],
       "sources": [
         {
@@ -2023,13 +2022,6 @@
           "channel_name": "DW News",
           "url": "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
           "channel_path": "/dw-news/index.m3u8"
-        },
-        {
-          "provider": "jagobd",
-          "channel_name": "DW News",
-          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?wmsAuthSign=",
-          "channel_path": "/dw-news/index.m3u8",
-          "page_url": "https://www.jagobd.com/dwnews"
         }
       ]
     },
@@ -2095,7 +2087,8 @@
       "name": "Ekushey TV",
       "path": "/ekusheytv/index.m3u8",
       "providers": [
-        "aynaott"
+        "aynaott",
+        "jagobd"
       ],
       "sources": [
         {
@@ -2103,6 +2096,13 @@
           "channel_name": "ETV",
           "url": "https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8",
           "channel_path": "/etv/index.m3u8"
+        },
+        {
+          "provider": "jagobd",
+          "channel_name": "Ekushey TV",
+          "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8?wmsAuthSign=",
+          "channel_path": "/ekushey-tv/index.m3u8",
+          "page_url": "https://www.jagobd.com/ekushey-tv"
         }
       ],
       "aliases": [

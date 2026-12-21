@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import asyncio
 import json
-import threading
 import time
 import unittest
 from pathlib import Path
@@ -257,7 +256,7 @@ class DashboardTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(removed_proxy.status_code, 404)
         self.assertEqual(scrape_jagobd.call_count, 1)
 
-    async def test_combined_channel_redirects_to_first_available_hls_source(self) -> None:
+    async def test_combined_channel_returns_master_with_provider_variants(self) -> None:
         (self.data_dir / "aynaott.json").write_text(
             json.dumps({
                 "provider": "aynaott",
@@ -326,36 +325,32 @@ class DashboardTests(unittest.IsolatedAsyncioTestCase):
             encoding="utf-8",
         )
 
-        primary_probe_started = threading.Event()
-        release_primary_probe = threading.Event()
+        manifests = {
+            "https://media.example/gazi.m3u8": (
+                "#EXTM3U\n#EXT-X-VERSION:4\n"
+                "#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720\n"
+                "gazi-720.m3u8\n"
+            ),
+            "https://backup.example/gtv.m3u8": (
+                "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1800000,RESOLUTION=1280x720\n"
+                "https://backup.example/gtv-720.m3u8\n"
+            ),
+        }
+        with patch.object(
+            web,
+            "fetch_hls_manifest",
+            side_effect=lambda url, *_: (manifests[url], url),
+        ) as fetch_manifest:
+            response = await self.client.get("/gtv/index.m3u8")
 
-        def probe_candidate(url: str, *_: object) -> None:
-            if url == "https://media.example/gazi.m3u8":
-                primary_probe_started.set()
-                release_primary_probe.wait(timeout=2)
-                raise PlaybackError("Primary manifest is unavailable.")
-
-        with patch.object(web, "probe_hls_playlist", side_effect=probe_candidate) as probe:
-            request = asyncio.create_task(self.client.get("/gtv/index.m3u8"))
-            try:
-                self.assertTrue(await asyncio.to_thread(primary_probe_started.wait, 1))
-                response = await asyncio.wait_for(request, timeout=1)
-            finally:
-                release_primary_probe.set()
-                if not request.done():
-                    await request
-
-        self.assertEqual(response.status_code, 302)
-        self.assertEqual(response.headers["location"], "https://backup.example/gtv.m3u8")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("application/vnd.apple.mpegurl", response.headers["content-type"])
         self.assertEqual(response.headers["access-control-allow-origin"], "*")
-        self.assertEqual(probe.call_count, 2)
-        self.assertEqual(
-            {call.args[0] for call in probe.call_args_list},
-            {
-                "https://media.example/gazi.m3u8",
-                "https://backup.example/gtv.m3u8",
-            },
-        )
+        self.assertIn("#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720", response.text)
+        self.assertIn("https://media.example/gazi-720.m3u8", response.text)
+        self.assertIn("#EXT-X-STREAM-INF:BANDWIDTH=1800000,RESOLUTION=1280x720", response.text)
+        self.assertIn("https://backup.example/gtv-720.m3u8", response.text)
+        self.assertEqual(fetch_manifest.call_count, 2)
         primary = await self.client.get("/gazi-tv/index.m3u8?provider=aynaott")
         backup = await self.client.get(
             "/gazi-television-gtv/index.m3u8?provider=sm_iptv",
@@ -422,19 +417,107 @@ class DashboardTests(unittest.IsolatedAsyncioTestCase):
             encoding="utf-8",
         )
 
-        def probe_candidate(url: str, *_: object) -> None:
-            if url != saved_playlist:
-                raise PlaybackError("Backup is unavailable.")
-
         with (
-            patch.object(web, "probe_hls_playlist", side_effect=probe_candidate),
+            patch.object(
+                web,
+                "fetch_hls_manifest",
+                return_value=(
+                    "#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\nchannel-one-media.m3u8\n",
+                    saved_playlist,
+                ),
+            ),
             patch.object(web, "_scrape_jagobd_channel") as scrape_jagobd,
         ):
             response = await self.client.get("/channelone/index.m3u8")
 
-        self.assertEqual(response.status_code, 302)
-        self.assertEqual(response.headers["location"], saved_playlist)
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(
+            "https://static.jagobd.com.bd/channel-one-media.m3u8",
+            response.text,
+        )
         scrape_jagobd.assert_not_called()
+
+    async def test_al_jazeera_master_flattens_both_provider_manifests(self) -> None:
+        jagobd_url = "https://static.jagobd.com.bd/aljazeera.m3u8"
+        sm_iptv_url = "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int.m3u8"
+        (self.data_dir / "jagobd.json").write_text(
+            json.dumps({
+                "provider": "jagobd",
+                "channels": [{
+                    "name": "Al Jazeera",
+                    "path": "/al-jazeera/index.m3u8",
+                    "page_url": "https://www.jagobd.com/aljazeera",
+                    "m3u8": jagobd_url,
+                }],
+            }),
+            encoding="utf-8",
+        )
+        (self.data_dir / "sm_iptv.json").write_text(
+            json.dumps({
+                "provider": "sm_iptv",
+                "channels": [{
+                    "name": "Al Jazeera",
+                    "path": "/al-jazeera/index.m3u8",
+                    "m3u8": sm_iptv_url,
+                    "all_urls": [sm_iptv_url],
+                }],
+            }),
+            encoding="utf-8",
+        )
+        (self.data_dir / "merged_channels.json").write_text(
+            json.dumps({
+                "provider": "merged",
+                "channels": [{
+                    "key": "aljazeera",
+                    "name": "Al Jazeera",
+                    "path": "/aljazeera/index.m3u8",
+                    "sources": [
+                        {
+                            "provider": "jagobd",
+                            "channel_name": "Al Jazeera",
+                            "channel_path": "/al-jazeera/index.m3u8",
+                            "page_url": "https://www.jagobd.com/aljazeera",
+                            "url": jagobd_url,
+                        },
+                        {
+                            "provider": "sm_iptv",
+                            "channel_name": "Al Jazeera",
+                            "channel_path": "/al-jazeera/index.m3u8",
+                            "url": sm_iptv_url,
+                        },
+                    ],
+                }],
+            }),
+            encoding="utf-8",
+        )
+        manifests = {
+            jagobd_url: (
+                "#EXTM3U\n#EXT-X-VERSION:4\n"
+                '#EXT-X-STREAM-INF:BANDWIDTH=7900000,AVERAGE-BANDWIDTH=6320000,'
+                'RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2",CLOSED-CAPTIONS=NONE\n'
+                "aljazeera-1080.m3u8\n"
+            ),
+            sm_iptv_url: (
+                "#EXTM3U\n#EXT-X-VERSION:3\n"
+                "#EXT-X-STREAM-INF:BANDWIDTH=1600000,RESOLUTION=1280x720\n"
+                "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int_720/index.m3u8\n"
+            ),
+        }
+        with patch.object(
+            web,
+            "fetch_hls_manifest",
+            side_effect=lambda url, *_: (manifests[url], url),
+        ):
+            response = await self.client.get("/aljazeera/index.m3u8")
+
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("https://static.jagobd.com.bd/aljazeera-1080.m3u8", response.text)
+        self.assertIn(
+            "https://drk6xq0vhn.gpcdn.net/hls/al_jazeera_int_720/index.m3u8",
+            response.text,
+        )
+        self.assertNotIn(jagobd_url, response.text)
+        self.assertNotIn(sm_iptv_url, response.text)
 
     async def test_combined_channel_returns_502_when_no_hls_source_is_available(self) -> None:
         (self.data_dir / "aynaott.json").write_text(
@@ -486,13 +569,13 @@ class DashboardTests(unittest.IsolatedAsyncioTestCase):
             }),
             encoding="utf-8",
         )
-        with patch.object(web, "probe_hls_playlist", side_effect=PlaybackError("Unavailable.")):
+        with patch.object(web, "fetch_hls_manifest", side_effect=PlaybackError("Unavailable.")):
             response = await self.client.get("/combined/index.m3u8")
 
         self.assertEqual(response.status_code, 502)
         self.assertEqual(
             response.json()["detail"],
-            "No merged channel source returned a valid HLS playlist.",
+            "No merged channel source returned a valid HLS variant playlist.",
         )
 
     async def test_combined_jagobd_source_without_saved_path_uses_its_page_slug(self) -> None:
@@ -590,6 +673,35 @@ class DashboardTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(page.status_code, 200)
         self.assertEqual(csrf.status_code, 200)
         self.assertEqual(rejected.status_code, 403)
+
+    async def test_railway_public_domain_is_allowed_without_manual_origin_setting(self) -> None:
+        with patch.dict(
+            "os.environ",
+            {"RAILWAY_PUBLIC_DOMAIN": "stream-control.up.railway.app"},
+            clear=False,
+        ):
+            app = web.create_app(
+                data_dir=self.data_dir,
+                port=5173,
+                admin_password=self.password,
+            )
+            async with app.router.lifespan_context(app):
+                transport = ASGITransport(app=app)
+                async with AsyncClient(
+                    transport=transport,
+                    base_url="https://stream-control.up.railway.app",
+                    auth=self.auth,
+                ) as railway_client:
+                    allowed = await railway_client.get("/")
+                async with AsyncClient(
+                    transport=transport,
+                    base_url="https://other.up.railway.app",
+                    auth=self.auth,
+                ) as other_client:
+                    rejected = await other_client.get("/")
+
+        self.assertEqual(allowed.status_code, 200)
+        self.assertEqual(rejected.status_code, 400)
 
     async def test_cloudflare_https_tunnel_needs_no_manual_hostname_allowlist(self) -> None:
         (self.data_dir / "aynaott.json").write_text(

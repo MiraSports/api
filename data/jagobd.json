@@ -455,16 +455,6 @@
       "path": "/france-24/index.m3u8"
     },
     {
-      "name": "DW News",
-      "page_url": "https://www.jagobd.com/dwnews",
-      "m3u8": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?wmsAuthSign=",
-      "all_urls": [
-        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dwnews.stream/playlist.m3u8?wmsAuthSign="
-      ],
-      "provider": "jagobd",
-      "path": "/dw-news/index.m3u8"
-    },
-    {
       "name": "Azan TV Canada",
       "page_url": "https://www.jagobd.com/azan-tv",
       "m3u8": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/azantv.stream/playlist.m3u8?wmsAuthSign=",
@@ -635,6 +625,16 @@
       "path": "/sa-tv/index.m3u8"
     },
     {
+      "name": "Ekushey TV",
+      "page_url": "https://www.jagobd.com/ekushey-tv",
+      "m3u8": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8?wmsAuthSign=",
+      "all_urls": [
+        "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/playlist.m3u8?wmsAuthSign="
+      ],
+      "provider": "jagobd",
+      "path": "/ekushey-tv/index.m3u8"
+    },
+    {
       "name": "My TV",
       "page_url": "https://www.jagobd.com/my-tv",
       "m3u8": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/playlist.m3u8?wmsAuthSign=",
@@ -720,7 +720,7 @@
     },
     {
       "name": "Noborup TV",
-      "reason": "Provider returned HTTP 404."
+      "reason": "Provider returned HTTP 500."
     },
     {
       "name": "Gbangla Tv",
@@ -803,6 +803,10 @@
       "reason": "Provider returned HTTP 404."
     },
     {
+      "name": "DW News",
+      "reason": "Provider returned HTTP 500."
+    },
+    {
       "name": "Btv Chittagong",
       "reason": "Provider returned HTTP 404."
     },
@@ -828,7 +832,7 @@
     },
     {
       "name": "ATN Islamic TV",
-      "reason": "Provider returned HTTP 500."
+      "reason": "Provider returned HTTP 404."
     },
     {
       "name": "Somoy News",
@@ -841,10 +845,6 @@
     {
       "name": "ATN Music",
       "reason": "Provider request timed out."
-    },
-    {
-      "name": "Ekushey TV",
-      "reason": "Provider returned HTTP 500."
     },
     {
       "name": "Asian TV",
@@ -865,5 +865,5 @@
   ],
   "pages_processed": 2,
   "total_pages": 2,
-  "scraped_at": "2026-12-21T10:32:05.400245+00:00"
+  "scraped_at": "2026-12-21T12:51:16.763370+00:00"
 }
